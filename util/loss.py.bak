@@ -1,0 +1,39 @@
+import torch
+from torch import nn
+
+
+# class SiLogLoss(nn.Module):
+#     def __init__(self, lambd=0.5):
+#         super().__init__()
+#         self.lambd = lambd
+
+#     def forward(self, pred, target, valid_mask):
+#         valid_mask = valid_mask.detach()
+#         diff_log = torch.log(target[valid_mask]) - torch.log(pred[valid_mask])
+#         #diff_log = target[valid_mask] - pred[valid_mask]
+#         loss = torch.sqrt(torch.pow(diff_log, 2).mean() -
+#                           self.lambd * torch.pow(diff_log.mean(), 2))
+
+#         return loss
+
+class SiLogLoss(nn.Module):
+    def __init__(self, lambd=0.5):
+        super().__init__()
+        self.lambd = lambd
+
+    def forward(self, pred, target, valid_mask):
+        valid_mask = valid_mask.detach()
+        if valid_mask.sum() == 0:
+            return torch.tensor(0.0).cuda()
+
+        # Fondamentale: usiamo clamp e +1 per evitare log(0) e valori negativi
+        # In nDSM le altezze sono piccole, quindi +1 è un ottimo stabilizzatore
+        pred_log = torch.log(torch.clamp(pred[valid_mask], min=1e-4) + 1.0)
+        target_log = torch.log(target[valid_mask] + 1.0)
+        
+        diff_log = target_log - pred_log
+
+        loss = torch.sqrt(torch.pow(diff_log, 2).mean() -
+                          self.lambd * torch.pow(diff_log.mean(), 2))
+
+        return loss

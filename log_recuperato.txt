@@ -1,0 +1,1998 @@
+[2026-04-28 16:45:28,558][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 0.0002,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 16:45:31,594][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 16:45:31,596][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 16:45:31,596][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 16:45:40,586][    INFO] DEBUG Iter 0 | Pred Min: 1.99, Max: 2.01 | GT Min: -0.28, Max: 29.50
+[2026-04-28 16:45:47,274][    INFO] Iter: 0/130, LR: 0.0002000, Loss: 6.853
+[2026-04-28 16:48:07,235][    INFO] Iter: 100/130, LR: 0.0001986, Loss: 13.912
+[2026-04-28 16:49:09,715][    INFO] ==========================================================================================
+[2026-04-28 16:49:09,715][    INFO]       s1,      MAE,     rmse
+[2026-04-28 16:49:09,716][    INFO]    0.002,    3.187,    5.912
+[2026-04-28 16:49:09,716][    INFO] ==========================================================================================
+[2026-04-28 16:49:11,485][    INFO] ===========> Epoch: 1/100, s1: 0.002
+[2026-04-28 16:49:11,485][    INFO] ===========> Epoch: 1/100, MAE: 3.187, rmse: 5.912
+[2026-04-28 16:49:13,441][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 1.97 | GT Min: -0.28, Max: 29.50
+[2026-04-28 16:49:14,354][    INFO] Iter: 0/130, LR: 0.0001982, Loss: 7.034
+[2026-04-28 16:51:33,967][    INFO] Iter: 100/130, LR: 0.0001968, Loss: 13.818
+[2026-04-28 16:52:36,496][    INFO] ==========================================================================================
+[2026-04-28 16:52:36,496][    INFO]       s1,      MAE,     rmse
+[2026-04-28 16:52:36,496][    INFO]    0.015,    3.073,    5.258
+[2026-04-28 16:52:36,496][    INFO] ==========================================================================================
+[2026-04-28 16:52:38,282][    INFO] ===========> Epoch: 2/100, s1: 0.015
+[2026-04-28 16:52:38,282][    INFO] ===========> Epoch: 2/100, MAE: 3.073, rmse: 5.258
+[2026-04-28 16:52:40,095][    INFO] DEBUG Iter 0 | Pred Min: 1.81, Max: 2.51 | GT Min: -0.28, Max: 29.50
+[2026-04-28 16:52:41,005][    INFO] Iter: 0/130, LR: 0.0001964, Loss: 6.844
+^C^C(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 16:52:50,134][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 0.0002,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 16:52:53,081][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 16:52:53,082][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 16:52:53,082][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 16:53:02,052][    INFO] DEBUG Iter 0 | Pred Min: 1.99, Max: 2.01 | GT Min: -0.28, Max: 29.50
+[2026-04-28 16:53:08,782][    INFO] Iter: 0/130, LR: 0.0002000, Loss: 6.844
+^C^C(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ls
+Dockerfile                                                                                                                                          organize_dfc.py
+Multistage_Adaptive_Feature_Enhancement_Mechanism_Driven_Single-View_Satellite_Image_Height_Estimation_Network_for_Building_3-D_Reconstruction.pdf  output
+assets                                                                                                                                              pth_read.py
+checkMaxMinDSM.py                                                                                                                                   pth_view.py
+checkPretrained.py                                                                                                                                  pyrightconfig.json
+checkpoints                                                                                                                                         requirements.txt
+compare_pth.py                                                                                                                                      run-new.py
+data                                                                                                                                                run.py
+dataset                                                                                                                                             run2.py
+debug_orientation                                                                                                                                   test.ipynb
+debug_orientation.py                                                                                                                                track1-test.txt
+depth_anything_v2                                                                                                                                   train.py
+depth_to_pointcloud.py                                                                                                                              trainNew.sh
+dist_train.sh                                                                                                                                       trainnew.py
+img.py                                                                                                                                              util
+make-txt.py                                                                                                                                         代码.py
+npy.py
+(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ python trainnew.py
+[2026-04-28 16:53:37,920][    INFO] {'bs': 3,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 512,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 5e-05,
+ 'max_depth': 100,
+ 'min_depth': 0.1,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/checkpoints/'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/dev/MAFENet/trainnew.py", line 356, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/dev/MAFENet/trainnew.py", line 108, in main
+[rank0]:     local_rank = int(os.environ["LOCAL_RANK"])
+[rank0]:                      ~~~~~~~~~~^^^^^^^^^^^^^^
+[rank0]:   File "<frozen os>", line 685, in __getitem__
+[rank0]: KeyError: 'LOCAL_RANK'
+[rank0]:[W428 16:53:38.743063641 ProcessGroupNCCL.cpp:1553] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info
+, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 16:54:41,181][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 0.0002,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+Primi 5 nomi parametri nel MODELLO: ['pretrained.cls_token', 'pretrained.pos_embed', 'pretrained.mask_token', 'pretrained.patch_embed.proj.weight', 'pretrained.patch_embed.proj.
+bias']
+Il modello ha la stringa 'pretrained' nei suoi nomi? True
+[2026-04-28 16:54:44,713][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 16:54:44,715][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 16:54:44,715][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 16:54:53,502][    INFO] DEBUG Iter 0 | Pred Min: 1.99, Max: 2.01 | GT Min: -0.28, Max: 29.50
+[2026-04-28 16:55:00,034][    INFO] Iter: 0/130, LR: 0.0002000, Loss: 6.844
+[2026-04-28 16:57:18,942][    INFO] Iter: 100/130, LR: 0.0001986, Loss: 13.343
+[2026-04-28 16:58:21,508][    INFO] ==========================================================================================
+[2026-04-28 16:58:21,509][    INFO]       s1,      MAE,     rmse
+[2026-04-28 16:58:21,509][    INFO]    0.015,    3.077,    5.261
+[2026-04-28 16:58:21,509][    INFO] ==========================================================================================
+[2026-04-28 16:58:23,423][    INFO] ===========> Epoch: 1/100, s1: 0.015
+[2026-04-28 16:58:23,423][    INFO] ===========> Epoch: 1/100, MAE: 3.077, rmse: 5.261
+[2026-04-28 16:58:25,227][    INFO] DEBUG Iter 0 | Pred Min: 1.80, Max: 2.14 | GT Min: -0.28, Max: 29.50
+[2026-04-28 16:58:26,141][    INFO] Iter: 0/130, LR: 0.0001982, Loss: 6.839
+[2026-04-28 17:00:45,945][    INFO] Iter: 100/130, LR: 0.0001968, Loss: 13.837
+[2026-04-28 17:01:48,559][    INFO] ==========================================================================================
+[2026-04-28 17:01:48,560][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:01:48,560][    INFO]    0.004,    3.134,    5.793
+[2026-04-28 17:01:48,560][    INFO] ==========================================================================================
+[2026-04-28 17:01:50,411][    INFO] ===========> Epoch: 2/100, s1: 0.015
+[2026-04-28 17:01:50,411][    INFO] ===========> Epoch: 2/100, MAE: 3.077, rmse: 5.261
+[2026-04-28 17:01:52,228][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 3.83 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:01:53,136][    INFO] Iter: 0/130, LR: 0.0001964, Loss: 6.973
+[2026-04-28 17:04:12,921][    INFO] Iter: 100/130, LR: 0.0001950, Loss: 13.784
+[2026-04-28 17:05:15,378][    INFO] ==========================================================================================
+[2026-04-28 17:05:15,378][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:05:15,378][    INFO]    0.000,    3.276,    6.004
+[2026-04-28 17:05:15,378][    INFO] ==========================================================================================
+[2026-04-28 17:05:17,199][    INFO] ===========> Epoch: 3/100, s1: 0.015
+[2026-04-28 17:05:17,200][    INFO] ===========> Epoch: 3/100, MAE: 3.077, rmse: 5.261
+[2026-04-28 17:05:19,032][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 6.02 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:05:19,933][    INFO] Iter: 0/130, LR: 0.0001946, Loss: 7.242
+[2026-04-28 17:07:29,233][    INFO] Iter: 100/130, LR: 0.0001932, Loss: 14.823
+[2026-04-28 17:08:28,914][    INFO] ==========================================================================================
+[2026-04-28 17:08:28,914][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:08:28,914][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:08:28,914][    INFO] ==========================================================================================
+[2026-04-28 17:08:30,850][    INFO] ===========> Epoch: 4/100, s1: 0.015
+[2026-04-28 17:08:30,850][    INFO] ===========> Epoch: 4/100, MAE: 3.077, rmse: 5.261
+[2026-04-28 17:08:32,724][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:08:33,528][    INFO] Iter: 0/130, LR: 0.0001928, Loss: 7.126
+^C^C(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 17:14:04,877][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'silog',
+ 'lr': 0.0002,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 17:14:07,788][    INFO] Loss: silog
+[2026-04-28 17:14:07,790][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 17:14:07,790][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 17:14:16,621][    INFO] DEBUG Iter 0 | Pred Min: 1.99, Max: 2.01 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:14:23,268][    INFO] Iter: 0/130, LR: 0.0002000, Loss: 1.066
+[2026-04-28 17:16:31,740][    INFO] Iter: 100/130, LR: 0.0001986, Loss: 1.816
+[2026-04-28 17:17:31,035][    INFO] ==========================================================================================
+[2026-04-28 17:17:31,035][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:17:31,035][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:17:31,035][    INFO] ==========================================================================================
+[2026-04-28 17:17:32,817][    INFO] ===========> Epoch: 1/100, s1: 0.000
+[2026-04-28 17:17:32,817][    INFO] ===========> Epoch: 1/100, MAE: 3.226, rmse: 6.003
+[2026-04-28 17:17:34,878][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:17:35,684][    INFO] Iter: 0/130, LR: 0.0001982, Loss: 1.343
+[2026-04-28 17:19:44,706][    INFO] Iter: 100/130, LR: 0.0001968, Loss: 1.816
+^C^C(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 17:20:25,047][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 0.0002,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 17:20:28,121][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 17:20:28,122][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 17:20:28,122][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 17:20:37,101][    INFO] DEBUG Iter 0 | Pred Min: 1.98, Max: 2.01 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:20:44,065][    INFO] Iter: 0/130, LR: 0.0002000, Loss: 6.845
+[2026-04-28 17:22:53,133][    INFO] Iter: 100/130, LR: 0.0001986, Loss: 14.823
+[2026-04-28 17:23:52,611][    INFO] ==========================================================================================
+[2026-04-28 17:23:52,612][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:23:52,612][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:23:52,612][    INFO] ==========================================================================================
+[2026-04-28 17:23:54,464][    INFO] ===========> Epoch: 1/100, s1: 0.000
+[2026-04-28 17:23:54,464][    INFO] ===========> Epoch: 1/100, MAE: 3.226, rmse: 6.003
+[2026-04-28 17:23:56,268][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:23:57,074][    INFO] Iter: 0/130, LR: 0.0001982, Loss: 7.126
+[2026-04-28 17:26:06,135][    INFO] Iter: 100/130, LR: 0.0001968, Loss: 14.795
+[2026-04-28 17:27:05,266][    INFO] ==========================================================================================
+[2026-04-28 17:27:05,267][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:27:05,267][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:27:05,267][    INFO] ==========================================================================================
+[2026-04-28 17:27:07,040][    INFO] ===========> Epoch: 2/100, s1: 0.000
+[2026-04-28 17:27:07,040][    INFO] ===========> Epoch: 2/100, MAE: 3.226, rmse: 6.003
+[2026-04-28 17:27:08,798][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:27:09,604][    INFO] Iter: 0/130, LR: 0.0001964, Loss: 7.134
+^CW0428 17:27:14.820000 1972841 site-packages/torch/distributed/elastic/agent/server/api.py:739] Received 2 death signal, shutting down workers
+W0428 17:27:14.822000 1972841 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1972929 closing signal SIGINT
+^CW0428 17:27:15.042000 1972841 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1972929 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1972841 got signal: 2
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dev/.virtualenvs/mafenet_env/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 740, in run
+    self._shutdown(e.sigval)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 413, in _shutdown
+    self._pcontext.close(death_sig)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 659, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 1022, in _close
+    handler.proc.wait(time_to_wait)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1972841 got signal: 2
+(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 17:29:55,915][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 2e-05,
+ 'max_depth': 100.0,
+ 'min_depth': 0.0,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 17:29:58,857][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 17:29:58,858][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 17:29:58,858][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 17:30:08,081][    INFO] DEBUG Iter 0 | Pred Min: 2.00, Max: 2.02 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:30:14,745][    INFO] Iter: 0/130, LR: 0.0000200, Loss: 6.783
+[2026-04-28 17:32:32,738][    INFO] Iter: 100/130, LR: 0.0000199, Loss: 13.623
+[2026-04-28 17:33:35,323][    INFO] ==========================================================================================
+[2026-04-28 17:33:35,324][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:33:35,324][    INFO]    0.000,    3.226,    6.002
+[2026-04-28 17:33:35,324][    INFO] ==========================================================================================
+[2026-04-28 17:33:37,159][    INFO] ===========> Epoch: 1/100, s1: 0.000
+[2026-04-28 17:33:37,159][    INFO] ===========> Epoch: 1/100, MAE: 3.226, rmse: 6.002
+[2026-04-28 17:33:39,111][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 2.35 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:33:40,017][    INFO] Iter: 0/130, LR: 0.0000198, Loss: 7.006
+[2026-04-28 17:35:49,573][    INFO] Iter: 100/130, LR: 0.0000197, Loss: 14.318
+[2026-04-28 17:36:48,917][    INFO] ==========================================================================================
+[2026-04-28 17:36:48,917][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:36:48,917][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:36:48,917][    INFO] ==========================================================================================
+[2026-04-28 17:36:50,722][    INFO] ===========> Epoch: 2/100, s1: 0.000
+[2026-04-28 17:36:50,723][    INFO] ===========> Epoch: 2/100, MAE: 3.226, rmse: 6.002
+[2026-04-28 17:36:52,536][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:36:53,341][    INFO] Iter: 0/130, LR: 0.0000196, Loss: 7.016
+[2026-04-28 17:39:02,505][    INFO] Iter: 100/130, LR: 0.0000195, Loss: 14.345
+[2026-04-28 17:40:02,092][    INFO] ==========================================================================================
+[2026-04-28 17:40:02,092][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:40:02,092][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:40:02,092][    INFO] ==========================================================================================
+[2026-04-28 17:40:03,944][    INFO] ===========> Epoch: 3/100, s1: 0.000
+[2026-04-28 17:40:03,944][    INFO] ===========> Epoch: 3/100, MAE: 3.226, rmse: 6.002
+[2026-04-28 17:40:05,747][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:40:06,552][    INFO] Iter: 0/130, LR: 0.0000195, Loss: 7.007
+[2026-04-28 17:42:15,730][    INFO] Iter: 100/130, LR: 0.0000193, Loss: 14.318
+[2026-04-28 17:43:14,955][    INFO] ==========================================================================================
+[2026-04-28 17:43:14,955][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:43:14,955][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:43:14,956][    INFO] ==========================================================================================
+[2026-04-28 17:43:16,710][    INFO] ===========> Epoch: 4/100, s1: 0.000
+[2026-04-28 17:43:16,710][    INFO] ===========> Epoch: 4/100, MAE: 3.226, rmse: 6.002
+[2026-04-28 17:43:18,543][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:43:19,348][    INFO] Iter: 0/130, LR: 0.0000193, Loss: 7.007
+[2026-04-28 17:45:28,562][    INFO] Iter: 100/130, LR: 0.0000191, Loss: 14.318
+[2026-04-28 17:46:27,998][    INFO] ==========================================================================================
+[2026-04-28 17:46:27,998][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:46:27,998][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:46:27,998][    INFO] ==========================================================================================
+[2026-04-28 17:46:29,893][    INFO] ===========> Epoch: 5/100, s1: 0.000
+[2026-04-28 17:46:29,894][    INFO] ===========> Epoch: 5/100, MAE: 3.226, rmse: 6.002
+[2026-04-28 17:46:31,680][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:46:32,485][    INFO] Iter: 0/130, LR: 0.0000191, Loss: 7.016
+[2026-04-28 17:48:41,570][    INFO] Iter: 100/130, LR: 0.0000190, Loss: 14.318
+[2026-04-28 17:49:41,078][    INFO] ==========================================================================================
+[2026-04-28 17:49:41,078][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:49:41,078][    INFO]    0.000,    3.226,    6.003
+[2026-04-28 17:49:41,078][    INFO] ==========================================================================================
+[2026-04-28 17:49:42,896][    INFO] ===========> Epoch: 6/100, s1: 0.000
+[2026-04-28 17:49:42,896][    INFO] ===========> Epoch: 6/100, MAE: 3.226, rmse: 6.002
+[2026-04-28 17:49:44,812][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 0.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:49:45,619][    INFO] Iter: 0/130, LR: 0.0000189, Loss: 7.007
+^CW0428 17:50:37.034000 1979388 site-packages/torch/distributed/elastic/agent/server/api.py:739] Received 2 death signal, shutting down workers
+W0428 17:50:37.036000 1979388 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1979468 closing signal SIGINT
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/dev/MAFENet/trainnew.py", line 356, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/dev/MAFENet/trainnew.py", line 217, in main
+[rank0]:     total_loss += loss.item()
+[rank0]:                   ^^^^^^^^^^^
+[rank0]: KeyboardInterrupt
+^CW0428 17:50:37.198000 1979388 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1979468 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1979388 got signal: 2
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dev/.virtualenvs/mafenet_env/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 740, in run
+    self._shutdown(e.sigval)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 413, in _shutdown
+    self._pcontext.close(death_sig)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 659, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 1022, in _close
+    handler.proc.wait(time_to_wait)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1979388 got signal: 2
+(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 17:50:57,243][    INFO] {'bs': 16,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 2e-05,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 17:51:00,123][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 17:51:00,124][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 17:51:00,124][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 17:51:09,076][    INFO] DEBUG Iter 0 | Pred Min: 2.00, Max: 2.02 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:51:15,707][    INFO] Iter: 0/130, LR: 0.0000200, Loss: 6.853
+[2026-04-28 17:53:35,190][    INFO] Iter: 100/130, LR: 0.0000199, Loss: 13.817
+[2026-04-28 17:54:37,528][    INFO] ==========================================================================================
+[2026-04-28 17:54:37,529][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:54:37,529][    INFO]    0.001,    3.126,    5.841
+[2026-04-28 17:54:37,529][    INFO] ==========================================================================================
+[2026-04-28 17:54:39,346][    INFO] ===========> Epoch: 1/100, s1: 0.001
+[2026-04-28 17:54:39,346][    INFO] ===========> Epoch: 1/100, MAE: 3.126, rmse: 5.841
+[2026-04-28 17:54:41,127][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 10.24 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:54:42,033][    INFO] Iter: 0/130, LR: 0.0000198, Loss: 6.756
+[2026-04-28 17:57:01,449][    INFO] Iter: 100/130, LR: 0.0000197, Loss: 13.635
+[2026-04-28 17:58:03,653][    INFO] ==========================================================================================
+[2026-04-28 17:58:03,653][    INFO]       s1,      MAE,     rmse
+[2026-04-28 17:58:03,653][    INFO]    0.016,    2.680,    5.076
+[2026-04-28 17:58:03,653][    INFO] ==========================================================================================
+[2026-04-28 17:58:05,494][    INFO] ===========> Epoch: 2/100, s1: 0.016
+[2026-04-28 17:58:05,494][    INFO] ===========> Epoch: 2/100, MAE: 2.680, rmse: 5.076
+[2026-04-28 17:58:07,485][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 8.21 | GT Min: -0.28, Max: 29.50
+[2026-04-28 17:58:08,394][    INFO] Iter: 0/130, LR: 0.0000196, Loss: 5.750
+[2026-04-28 18:00:27,897][    INFO] Iter: 100/130, LR: 0.0000195, Loss: 13.516
+[2026-04-28 18:01:30,425][    INFO] ==========================================================================================
+[2026-04-28 18:01:30,425][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:01:30,425][    INFO]    0.011,    2.803,    5.314
+[2026-04-28 18:01:30,425][    INFO] ==========================================================================================
+[2026-04-28 18:01:32,249][    INFO] ===========> Epoch: 3/100, s1: 0.016
+[2026-04-28 18:01:32,249][    INFO] ===========> Epoch: 3/100, MAE: 2.680, rmse: 5.076
+[2026-04-28 18:01:34,142][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 10.66 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:01:35,051][    INFO] Iter: 0/130, LR: 0.0000195, Loss: 5.981
+[2026-04-28 18:03:54,605][    INFO] Iter: 100/130, LR: 0.0000193, Loss: 13.196
+[2026-04-28 18:04:56,912][    INFO] ==========================================================================================
+[2026-04-28 18:04:56,913][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:04:56,913][    INFO]    0.008,    2.816,    5.335
+[2026-04-28 18:04:56,913][    INFO] ==========================================================================================
+[2026-04-28 18:04:58,681][    INFO] ===========> Epoch: 4/100, s1: 0.016
+[2026-04-28 18:04:58,682][    INFO] ===========> Epoch: 4/100, MAE: 2.680, rmse: 5.076
+[2026-04-28 18:05:00,549][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 11.11 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:05:01,458][    INFO] Iter: 0/130, LR: 0.0000193, Loss: 5.796
+^CW0428 18:06:30.430000 1994064 site-packages/torch/distributed/elastic/agent/server/api.py:739] Received 2 death signal, shutting down workers
+W0428 18:06:30.432000 1994064 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1994134 closing signal SIGINT
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/dev/MAFENet/trainnew.py", line 356, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/dev/MAFENet/trainnew.py", line 217, in main
+[rank0]:     total_loss += loss.item()
+[rank0]:                   ^^^^^^^^^^^
+[rank0]: KeyboardInterrupt
+^CW0428 18:06:30.852000 1994064 site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1994134 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1994064 got signal: 2
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dev/.virtualenvs/mafenet_env/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 740, in run
+    self._shutdown(e.sigval)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 413, in _shutdown
+    self._pcontext.close(death_sig)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 659, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 1022, in _close
+    handler.proc.wait(time_to_wait)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+  File "/home/dev/.virtualenvs/mafenet_env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1994064 got signal: 2
+(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ ./trainNew.sh
+[2026-04-28 18:07:28,630][    INFO] {'bs': 4,
+ 'dataset': 'vkitti',
+ 'encoder': 'vitl',
+ 'epochs': 100,
+ 'grad_weight': 0.25,
+ 'img_size': 518,
+ 'local_rank': 0,
+ 'loss': 'l1grad',
+ 'lr': 5e-06,
+ 'max_depth': 100.0,
+ 'min_depth': 0.001,
+ 'ngpus': 1,
+ 'port': None,
+ 'pretrained_from': '/home/dev/MAFENet/checkpoints/depth_anything_v2_vitl.pth',
+ 'save_path': '/home/dev/MAFENet/output/dfc19'}
+
+cudnn enabled: True, cudnn benchmark: True
+Dataset loaded: 2089 paired samples found.
+train samples: 2089
+Dataset loaded: 694 paired samples found.
+[2026-04-28 18:07:31,945][    INFO] Loss: l1grad (grad_weight=0.25)
+[2026-04-28 18:07:31,947][    INFO] ===========> Epoch: 0/100, s1: 0.000
+[2026-04-28 18:07:31,947][    INFO] ===========> Epoch: 0/100, MAE: 100.000, rmse: 100.000
+[2026-04-28 18:07:38,321][    INFO] DEBUG Iter 0 | Pred Min: 2.12, Max: 2.14 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:07:40,926][    INFO] Iter: 0/522, LR: 0.0000050, Loss: 6.493
+[2026-04-28 18:08:15,941][    INFO] Iter: 100/522, LR: 0.0000050, Loss: 7.513
+[2026-04-28 18:08:51,591][    INFO] Iter: 200/522, LR: 0.0000050, Loss: 2.620
+[2026-04-28 18:09:27,555][    INFO] Iter: 300/522, LR: 0.0000050, Loss: 4.436
+[2026-04-28 18:10:03,524][    INFO] Iter: 400/522, LR: 0.0000050, Loss: 11.167
+[2026-04-28 18:10:39,462][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 8.14 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:10:39,695][    INFO] Iter: 500/522, LR: 0.0000050, Loss: 1.327
+[2026-04-28 18:11:07,889][    INFO] ==========================================================================================
+[2026-04-28 18:11:07,890][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:11:07,890][    INFO]    0.017,    2.782,    5.286
+[2026-04-28 18:11:07,890][    INFO] ==========================================================================================
+[2026-04-28 18:11:09,816][    INFO] ===========> Epoch: 1/100, s1: 0.017
+[2026-04-28 18:11:09,816][    INFO] ===========> Epoch: 1/100, MAE: 2.782, rmse: 5.286
+[2026-04-28 18:11:10,684][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 13.45 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:11:10,919][    INFO] Iter: 0/522, LR: 0.0000050, Loss: 5.268
+[2026-04-28 18:11:46,614][    INFO] Iter: 100/522, LR: 0.0000049, Loss: 6.763
+[2026-04-28 18:12:22,420][    INFO] Iter: 200/522, LR: 0.0000049, Loss: 2.058
+[2026-04-28 18:12:58,326][    INFO] Iter: 300/522, LR: 0.0000049, Loss: 4.379
+[2026-04-28 18:13:34,239][    INFO] Iter: 400/522, LR: 0.0000049, Loss: 10.980
+[2026-04-28 18:14:10,182][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 14.32 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:14:10,414][    INFO] Iter: 500/522, LR: 0.0000049, Loss: 1.614
+[2026-04-28 18:14:38,620][    INFO] ==========================================================================================
+[2026-04-28 18:14:38,621][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:14:38,621][    INFO]    0.024,    2.607,    4.990
+[2026-04-28 18:14:38,621][    INFO] ==========================================================================================
+[2026-04-28 18:14:40,368][    INFO] ===========> Epoch: 2/100, s1: 0.024
+[2026-04-28 18:14:40,368][    INFO] ===========> Epoch: 2/100, MAE: 2.607, rmse: 4.990
+[2026-04-28 18:14:41,177][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 14.40 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:14:41,410][    INFO] Iter: 0/522, LR: 0.0000049, Loss: 4.941
+[2026-04-28 18:15:17,206][    INFO] Iter: 100/522, LR: 0.0000049, Loss: 6.354
+[2026-04-28 18:15:53,103][    INFO] Iter: 200/522, LR: 0.0000049, Loss: 1.707
+[2026-04-28 18:16:28,999][    INFO] Iter: 300/522, LR: 0.0000049, Loss: 4.334
+[2026-04-28 18:17:04,883][    INFO] Iter: 400/522, LR: 0.0000049, Loss: 10.744
+[2026-04-28 18:17:40,656][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 17.10 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:17:40,890][    INFO] Iter: 500/522, LR: 0.0000049, Loss: 1.701
+[2026-04-28 18:18:09,043][    INFO] ==========================================================================================
+[2026-04-28 18:18:09,043][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:18:09,043][    INFO]    0.030,    2.520,    4.835
+[2026-04-28 18:18:09,043][    INFO] ==========================================================================================
+[2026-04-28 18:18:10,909][    INFO] ===========> Epoch: 3/100, s1: 0.030
+[2026-04-28 18:18:10,909][    INFO] ===========> Epoch: 3/100, MAE: 2.520, rmse: 4.835
+[2026-04-28 18:18:11,714][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 13.45 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:18:11,949][    INFO] Iter: 0/522, LR: 0.0000049, Loss: 4.914
+[2026-04-28 18:18:47,752][    INFO] Iter: 100/522, LR: 0.0000049, Loss: 6.805
+[2026-04-28 18:19:23,692][    INFO] Iter: 200/522, LR: 0.0000048, Loss: 1.652
+[2026-04-28 18:19:59,607][    INFO] Iter: 300/522, LR: 0.0000048, Loss: 4.271
+[2026-04-28 18:20:37,421][    INFO] Iter: 400/522, LR: 0.0000048, Loss: 10.299
+[2026-04-28 18:21:13,279][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 19.90 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:21:13,511][    INFO] Iter: 500/522, LR: 0.0000048, Loss: 1.407
+[2026-04-28 18:21:41,625][    INFO] ==========================================================================================
+[2026-04-28 18:21:41,625][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:21:41,625][    INFO]    0.033,    2.414,    4.667
+[2026-04-28 18:21:41,625][    INFO] ==========================================================================================
+[2026-04-28 18:21:43,434][    INFO] ===========> Epoch: 4/100, s1: 0.033
+[2026-04-28 18:21:43,434][    INFO] ===========> Epoch: 4/100, MAE: 2.414, rmse: 4.667
+[2026-04-28 18:21:44,237][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 12.63 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:21:44,474][    INFO] Iter: 0/522, LR: 0.0000048, Loss: 4.864
+[2026-04-28 18:22:20,238][    INFO] Iter: 100/522, LR: 0.0000048, Loss: 6.620
+[2026-04-28 18:22:55,981][    INFO] Iter: 200/522, LR: 0.0000048, Loss: 1.646
+[2026-04-28 18:23:31,746][    INFO] Iter: 300/522, LR: 0.0000048, Loss: 4.230
+[2026-04-28 18:24:07,580][    INFO] Iter: 400/522, LR: 0.0000048, Loss: 10.094
+[2026-04-28 18:24:43,419][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 17.75 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:24:43,653][    INFO] Iter: 500/522, LR: 0.0000048, Loss: 1.285
+[2026-04-28 18:25:11,811][    INFO] ==========================================================================================
+[2026-04-28 18:25:11,811][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:25:11,812][    INFO]    0.035,    2.387,    4.622
+[2026-04-28 18:25:11,812][    INFO] ==========================================================================================
+[2026-04-28 18:25:13,618][    INFO] ===========> Epoch: 5/100, s1: 0.035
+[2026-04-28 18:25:13,618][    INFO] ===========> Epoch: 5/100, MAE: 2.387, rmse: 4.622
+[2026-04-28 18:25:14,414][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 13.50 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:25:14,646][    INFO] Iter: 0/522, LR: 0.0000048, Loss: 4.795
+[2026-04-28 18:25:50,340][    INFO] Iter: 100/522, LR: 0.0000048, Loss: 6.488
+[2026-04-28 18:26:26,091][    INFO] Iter: 200/522, LR: 0.0000048, Loss: 1.439
+[2026-04-28 18:27:01,913][    INFO] Iter: 300/522, LR: 0.0000047, Loss: 4.171
+[2026-04-28 18:27:37,769][    INFO] Iter: 400/522, LR: 0.0000047, Loss: 9.766
+[2026-04-28 18:28:13,640][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 19.86 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:28:13,872][    INFO] Iter: 500/522, LR: 0.0000047, Loss: 1.139
+[2026-04-28 18:28:42,113][    INFO] ==========================================================================================
+[2026-04-28 18:28:42,114][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:28:42,114][    INFO]    0.034,    2.338,    4.544
+[2026-04-28 18:28:42,114][    INFO] ==========================================================================================
+[2026-04-28 18:28:44,007][    INFO] ===========> Epoch: 6/100, s1: 0.035
+[2026-04-28 18:28:44,008][    INFO] ===========> Epoch: 6/100, MAE: 2.338, rmse: 4.544
+[2026-04-28 18:28:44,806][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 11.41 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:28:45,040][    INFO] Iter: 0/522, LR: 0.0000047, Loss: 4.855
+[2026-04-28 18:29:20,836][    INFO] Iter: 100/522, LR: 0.0000047, Loss: 6.123
+[2026-04-28 18:29:56,717][    INFO] Iter: 200/522, LR: 0.0000047, Loss: 1.245
+[2026-04-28 18:30:32,558][    INFO] Iter: 300/522, LR: 0.0000047, Loss: 3.963
+[2026-04-28 18:31:08,333][    INFO] Iter: 400/522, LR: 0.0000047, Loss: 9.475
+[2026-04-28 18:31:44,194][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 20.15 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:31:44,426][    INFO] Iter: 500/522, LR: 0.0000047, Loss: 1.084
+[2026-04-28 18:32:12,655][    INFO] ==========================================================================================
+[2026-04-28 18:32:12,656][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:32:12,656][    INFO]    0.033,    2.337,    4.538
+[2026-04-28 18:32:12,656][    INFO] ==========================================================================================
+[2026-04-28 18:32:14,565][    INFO] ===========> Epoch: 7/100, s1: 0.035
+[2026-04-28 18:32:14,565][    INFO] ===========> Epoch: 7/100, MAE: 2.337, rmse: 4.538
+[2026-04-28 18:32:15,423][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 12.49 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:32:15,658][    INFO] Iter: 0/522, LR: 0.0000047, Loss: 4.841
+[2026-04-28 18:32:51,469][    INFO] Iter: 100/522, LR: 0.0000047, Loss: 6.097
+[2026-04-28 18:33:27,328][    INFO] Iter: 200/522, LR: 0.0000047, Loss: 0.794
+[2026-04-28 18:34:03,220][    INFO] Iter: 300/522, LR: 0.0000047, Loss: 3.851
+[2026-04-28 18:34:39,091][    INFO] Iter: 400/522, LR: 0.0000046, Loss: 9.188
+[2026-04-28 18:35:14,993][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 20.93 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:35:15,227][    INFO] Iter: 500/522, LR: 0.0000046, Loss: 1.125
+[2026-04-28 18:35:43,354][    INFO] ==========================================================================================
+[2026-04-28 18:35:43,354][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:35:43,354][    INFO]    0.037,    2.267,    4.434
+[2026-04-28 18:35:43,354][    INFO] ==========================================================================================
+[2026-04-28 18:35:45,238][    INFO] ===========> Epoch: 8/100, s1: 0.037
+[2026-04-28 18:35:45,238][    INFO] ===========> Epoch: 8/100, MAE: 2.267, rmse: 4.434
+[2026-04-28 18:35:46,034][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 13.67 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:35:46,266][    INFO] Iter: 0/522, LR: 0.0000046, Loss: 4.682
+[2026-04-28 18:36:21,996][    INFO] Iter: 100/522, LR: 0.0000046, Loss: 5.930
+[2026-04-28 18:36:57,819][    INFO] Iter: 200/522, LR: 0.0000046, Loss: 0.769
+[2026-04-28 18:37:33,643][    INFO] Iter: 300/522, LR: 0.0000046, Loss: 3.883
+[2026-04-28 18:38:09,543][    INFO] Iter: 400/522, LR: 0.0000046, Loss: 9.224
+[2026-04-28 18:38:45,389][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.15 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:38:45,620][    INFO] Iter: 500/522, LR: 0.0000046, Loss: 1.080
+[2026-04-28 18:39:13,777][    INFO] ==========================================================================================
+[2026-04-28 18:39:13,778][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:39:13,778][    INFO]    0.032,    2.329,    4.521
+[2026-04-28 18:39:13,778][    INFO] ==========================================================================================
+[2026-04-28 18:39:15,569][    INFO] ===========> Epoch: 9/100, s1: 0.037
+[2026-04-28 18:39:15,569][    INFO] ===========> Epoch: 9/100, MAE: 2.267, rmse: 4.434
+[2026-04-28 18:39:16,402][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 10.70 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:39:16,634][    INFO] Iter: 0/522, LR: 0.0000046, Loss: 4.857
+[2026-04-28 18:39:52,449][    INFO] Iter: 100/522, LR: 0.0000046, Loss: 5.965
+[2026-04-28 18:40:28,351][    INFO] Iter: 200/522, LR: 0.0000046, Loss: 0.892
+[2026-04-28 18:41:04,284][    INFO] Iter: 300/522, LR: 0.0000046, Loss: 3.857
+[2026-04-28 18:41:40,107][    INFO] Iter: 400/522, LR: 0.0000046, Loss: 8.797
+[2026-04-28 18:42:15,903][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.30 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:42:16,134][    INFO] Iter: 500/522, LR: 0.0000045, Loss: 1.070
+[2026-04-28 18:42:44,231][    INFO] ==========================================================================================
+[2026-04-28 18:42:44,231][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:42:44,231][    INFO]    0.038,    2.204,    4.319
+[2026-04-28 18:42:44,231][    INFO] ==========================================================================================
+[2026-04-28 18:42:46,106][    INFO] ===========> Epoch: 10/100, s1: 0.038
+[2026-04-28 18:42:46,106][    INFO] ===========> Epoch: 10/100, MAE: 2.204, rmse: 4.319
+[2026-04-28 18:42:47,033][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 13.53 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:42:47,267][    INFO] Iter: 0/522, LR: 0.0000045, Loss: 4.640
+[2026-04-28 18:43:22,996][    INFO] Iter: 100/522, LR: 0.0000045, Loss: 5.917
+[2026-04-28 18:43:58,801][    INFO] Iter: 200/522, LR: 0.0000045, Loss: 0.811
+[2026-04-28 18:44:34,685][    INFO] Iter: 300/522, LR: 0.0000045, Loss: 3.649
+[2026-04-28 18:45:10,511][    INFO] Iter: 400/522, LR: 0.0000045, Loss: 8.531
+[2026-04-28 18:45:46,400][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.05 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:45:46,633][    INFO] Iter: 500/522, LR: 0.0000045, Loss: 1.067
+[2026-04-28 18:46:14,789][    INFO] ==========================================================================================
+[2026-04-28 18:46:14,790][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:46:14,790][    INFO]    0.035,    2.247,    4.389
+[2026-04-28 18:46:14,790][    INFO] ==========================================================================================
+[2026-04-28 18:46:16,634][    INFO] ===========> Epoch: 11/100, s1: 0.038
+[2026-04-28 18:46:16,634][    INFO] ===========> Epoch: 11/100, MAE: 2.204, rmse: 4.319
+[2026-04-28 18:46:17,485][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 14.30 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:46:17,718][    INFO] Iter: 0/522, LR: 0.0000045, Loss: 4.592
+[2026-04-28 18:46:53,564][    INFO] Iter: 100/522, LR: 0.0000045, Loss: 5.857
+[2026-04-28 18:47:29,478][    INFO] Iter: 200/522, LR: 0.0000045, Loss: 0.715
+[2026-04-28 18:48:05,279][    INFO] Iter: 300/522, LR: 0.0000045, Loss: 3.569
+[2026-04-28 18:48:41,154][    INFO] Iter: 400/522, LR: 0.0000045, Loss: 8.447
+[2026-04-28 18:49:17,027][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 22.75 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:49:17,259][    INFO] Iter: 500/522, LR: 0.0000045, Loss: 1.071
+[2026-04-28 18:49:45,395][    INFO] ==========================================================================================
+[2026-04-28 18:49:45,396][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:49:45,396][    INFO]    0.042,    2.114,    4.162
+[2026-04-28 18:49:45,396][    INFO] ==========================================================================================
+[2026-04-28 18:49:47,282][    INFO] ===========> Epoch: 12/100, s1: 0.042
+[2026-04-28 18:49:47,282][    INFO] ===========> Epoch: 12/100, MAE: 2.114, rmse: 4.162
+[2026-04-28 18:49:48,069][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 14.32 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:49:48,302][    INFO] Iter: 0/522, LR: 0.0000045, Loss: 4.576
+[2026-04-28 18:50:24,124][    INFO] Iter: 100/522, LR: 0.0000044, Loss: 5.803
+[2026-04-28 18:50:59,991][    INFO] Iter: 200/522, LR: 0.0000044, Loss: 0.517
+[2026-04-28 18:51:35,881][    INFO] Iter: 300/522, LR: 0.0000044, Loss: 3.525
+[2026-04-28 18:52:11,759][    INFO] Iter: 400/522, LR: 0.0000044, Loss: 8.202
+[2026-04-28 18:52:47,658][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.04 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:52:47,891][    INFO] Iter: 500/522, LR: 0.0000044, Loss: 1.011
+[2026-04-28 18:53:16,124][    INFO] ==========================================================================================
+[2026-04-28 18:53:16,125][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:53:16,125][    INFO]    0.047,    2.040,    4.033
+[2026-04-28 18:53:16,125][    INFO] ==========================================================================================
+[2026-04-28 18:53:18,014][    INFO] ===========> Epoch: 13/100, s1: 0.047
+[2026-04-28 18:53:18,015][    INFO] ===========> Epoch: 13/100, MAE: 2.040, rmse: 4.033
+[2026-04-28 18:53:18,794][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 14.96 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:53:19,025][    INFO] Iter: 0/522, LR: 0.0000044, Loss: 4.530
+[2026-04-28 18:53:54,800][    INFO] Iter: 100/522, LR: 0.0000044, Loss: 5.764
+[2026-04-28 18:54:30,659][    INFO] Iter: 200/522, LR: 0.0000044, Loss: 0.517
+[2026-04-28 18:55:06,438][    INFO] Iter: 300/522, LR: 0.0000044, Loss: 3.633
+[2026-04-28 18:55:42,288][    INFO] Iter: 400/522, LR: 0.0000044, Loss: 8.044
+[2026-04-28 18:56:18,112][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.81 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:56:18,343][    INFO] Iter: 500/522, LR: 0.0000044, Loss: 1.061
+[2026-04-28 18:56:46,486][    INFO] ==========================================================================================
+[2026-04-28 18:56:46,486][    INFO]       s1,      MAE,     rmse
+[2026-04-28 18:56:46,486][    INFO]    0.043,    2.070,    4.074
+[2026-04-28 18:56:46,486][    INFO] ==========================================================================================
+[2026-04-28 18:56:48,317][    INFO] ===========> Epoch: 14/100, s1: 0.047
+[2026-04-28 18:56:48,317][    INFO] ===========> Epoch: 14/100, MAE: 2.040, rmse: 4.033
+[2026-04-28 18:56:49,122][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 14.96 | GT Min: -0.28, Max: 29.50
+[2026-04-28 18:56:49,355][    INFO] Iter: 0/522, LR: 0.0000044, Loss: 4.506
+[2026-04-28 18:57:25,043][    INFO] Iter: 100/522, LR: 0.0000044, Loss: 5.685
+[2026-04-28 18:58:00,790][    INFO] Iter: 200/522, LR: 0.0000043, Loss: 0.581
+[2026-04-28 18:58:36,590][    INFO] Iter: 300/522, LR: 0.0000043, Loss: 3.431
+[2026-04-28 18:59:12,496][    INFO] Iter: 400/522, LR: 0.0000043, Loss: 7.943
+[2026-04-28 18:59:48,297][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.06 | GT Min: -0.53, Max: 25.16
+[2026-04-28 18:59:48,530][    INFO] Iter: 500/522, LR: 0.0000043, Loss: 1.018
+[2026-04-28 19:00:16,772][    INFO] ==========================================================================================
+[2026-04-28 19:00:16,773][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:00:16,773][    INFO]    0.045,    2.052,    4.048
+[2026-04-28 19:00:16,773][    INFO] ==========================================================================================
+[2026-04-28 19:00:18,620][    INFO] ===========> Epoch: 15/100, s1: 0.047
+[2026-04-28 19:00:18,621][    INFO] ===========> Epoch: 15/100, MAE: 2.040, rmse: 4.033
+[2026-04-28 19:00:19,402][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.18 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:00:19,635][    INFO] Iter: 0/522, LR: 0.0000043, Loss: 4.467
+[2026-04-28 19:00:55,358][    INFO] Iter: 100/522, LR: 0.0000043, Loss: 5.648
+[2026-04-28 19:01:31,261][    INFO] Iter: 200/522, LR: 0.0000043, Loss: 0.524
+[2026-04-28 19:02:07,129][    INFO] Iter: 300/522, LR: 0.0000043, Loss: 3.501
+[2026-04-28 19:02:43,046][    INFO] Iter: 400/522, LR: 0.0000043, Loss: 7.724
+[2026-04-28 19:03:18,929][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.56 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:03:19,160][    INFO] Iter: 500/522, LR: 0.0000043, Loss: 0.994
+[2026-04-28 19:03:47,356][    INFO] ==========================================================================================
+[2026-04-28 19:03:47,356][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:03:47,356][    INFO]    0.049,    2.020,    3.989
+[2026-04-28 19:03:47,356][    INFO] ==========================================================================================
+[2026-04-28 19:03:49,409][    INFO] ===========> Epoch: 16/100, s1: 0.049
+[2026-04-28 19:03:49,409][    INFO] ===========> Epoch: 16/100, MAE: 2.020, rmse: 3.989
+[2026-04-28 19:03:50,244][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.63 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:03:50,477][    INFO] Iter: 0/522, LR: 0.0000043, Loss: 4.441
+[2026-04-28 19:04:26,231][    INFO] Iter: 100/522, LR: 0.0000043, Loss: 5.718
+[2026-04-28 19:05:02,087][    INFO] Iter: 200/522, LR: 0.0000043, Loss: 0.517
+[2026-04-28 19:05:37,968][    INFO] Iter: 300/522, LR: 0.0000042, Loss: 3.400
+[2026-04-28 19:06:13,872][    INFO] Iter: 400/522, LR: 0.0000042, Loss: 7.409
+[2026-04-28 19:06:49,760][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.59 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:06:49,991][    INFO] Iter: 500/522, LR: 0.0000042, Loss: 0.976
+[2026-04-28 19:07:18,198][    INFO] ==========================================================================================
+[2026-04-28 19:07:18,198][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:07:18,198][    INFO]    0.046,    2.026,    3.993
+[2026-04-28 19:07:18,199][    INFO] ==========================================================================================
+[2026-04-28 19:07:20,276][    INFO] ===========> Epoch: 17/100, s1: 0.049
+[2026-04-28 19:07:20,276][    INFO] ===========> Epoch: 17/100, MAE: 2.020, rmse: 3.989
+[2026-04-28 19:07:21,074][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.42 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:07:21,307][    INFO] Iter: 0/522, LR: 0.0000042, Loss: 4.476
+[2026-04-28 19:07:57,030][    INFO] Iter: 100/522, LR: 0.0000042, Loss: 5.595
+[2026-04-28 19:08:32,867][    INFO] Iter: 200/522, LR: 0.0000042, Loss: 0.566
+[2026-04-28 19:09:08,721][    INFO] Iter: 300/522, LR: 0.0000042, Loss: 3.312
+[2026-04-28 19:09:44,595][    INFO] Iter: 400/522, LR: 0.0000042, Loss: 7.666
+[2026-04-28 19:10:20,458][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.07 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:10:20,690][    INFO] Iter: 500/522, LR: 0.0000042, Loss: 0.974
+[2026-04-28 19:10:48,911][    INFO] ==========================================================================================
+[2026-04-28 19:10:48,911][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:10:48,911][    INFO]    0.052,    1.996,    3.936
+[2026-04-28 19:10:48,911][    INFO] ==========================================================================================
+[2026-04-28 19:10:50,973][    INFO] ===========> Epoch: 18/100, s1: 0.052
+[2026-04-28 19:10:50,973][    INFO] ===========> Epoch: 18/100, MAE: 1.996, rmse: 3.936
+[2026-04-28 19:10:52,063][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:10:52,296][    INFO] Iter: 0/522, LR: 0.0000042, Loss: 4.359
+[2026-04-28 19:11:28,065][    INFO] Iter: 100/522, LR: 0.0000042, Loss: 5.602
+[2026-04-28 19:12:03,918][    INFO] Iter: 200/522, LR: 0.0000042, Loss: 0.522
+[2026-04-28 19:12:39,803][    INFO] Iter: 300/522, LR: 0.0000042, Loss: 3.378
+[2026-04-28 19:13:15,666][    INFO] Iter: 400/522, LR: 0.0000041, Loss: 7.524
+[2026-04-28 19:13:51,517][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.59 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:13:51,748][    INFO] Iter: 500/522, LR: 0.0000041, Loss: 0.940
+[2026-04-28 19:14:19,934][    INFO] ==========================================================================================
+[2026-04-28 19:14:19,934][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:14:19,934][    INFO]    0.050,    1.986,    3.920
+[2026-04-28 19:14:19,934][    INFO] ==========================================================================================
+[2026-04-28 19:14:22,028][    INFO] ===========> Epoch: 19/100, s1: 0.052
+[2026-04-28 19:14:22,028][    INFO] ===========> Epoch: 19/100, MAE: 1.986, rmse: 3.920
+[2026-04-28 19:14:22,818][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.21 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:14:23,052][    INFO] Iter: 0/522, LR: 0.0000041, Loss: 4.299
+[2026-04-28 19:14:58,744][    INFO] Iter: 100/522, LR: 0.0000041, Loss: 5.619
+[2026-04-28 19:15:34,544][    INFO] Iter: 200/522, LR: 0.0000041, Loss: 0.504
+[2026-04-28 19:16:10,352][    INFO] Iter: 300/522, LR: 0.0000041, Loss: 3.426
+[2026-04-28 19:16:46,200][    INFO] Iter: 400/522, LR: 0.0000041, Loss: 7.335
+[2026-04-28 19:17:22,023][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 22.72 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:17:22,257][    INFO] Iter: 500/522, LR: 0.0000041, Loss: 0.945
+[2026-04-28 19:17:50,388][    INFO] ==========================================================================================
+[2026-04-28 19:17:50,388][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:17:50,388][    INFO]    0.047,    1.992,    3.941
+[2026-04-28 19:17:50,388][    INFO] ==========================================================================================
+[2026-04-28 19:17:52,503][    INFO] ===========> Epoch: 20/100, s1: 0.052
+[2026-04-28 19:17:52,503][    INFO] ===========> Epoch: 20/100, MAE: 1.986, rmse: 3.920
+[2026-04-28 19:17:53,314][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.97 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:17:53,546][    INFO] Iter: 0/522, LR: 0.0000041, Loss: 4.309
+[2026-04-28 19:18:29,231][    INFO] Iter: 100/522, LR: 0.0000041, Loss: 5.716
+[2026-04-28 19:19:04,988][    INFO] Iter: 200/522, LR: 0.0000041, Loss: 0.490
+[2026-04-28 19:19:40,795][    INFO] Iter: 300/522, LR: 0.0000041, Loss: 3.362
+[2026-04-28 19:20:16,584][    INFO] Iter: 400/522, LR: 0.0000041, Loss: 7.153
+[2026-04-28 19:20:52,348][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.21 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:20:52,579][    INFO] Iter: 500/522, LR: 0.0000040, Loss: 0.950
+[2026-04-28 19:21:20,673][    INFO] ==========================================================================================
+[2026-04-28 19:21:20,673][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:21:20,673][    INFO]    0.053,    1.959,    3.872
+[2026-04-28 19:21:20,673][    INFO] ==========================================================================================
+[2026-04-28 19:21:22,609][    INFO] ===========> Epoch: 21/100, s1: 0.053
+[2026-04-28 19:21:22,609][    INFO] ===========> Epoch: 21/100, MAE: 1.959, rmse: 3.872
+[2026-04-28 19:21:23,391][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.65 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:21:23,624][    INFO] Iter: 0/522, LR: 0.0000040, Loss: 4.287
+[2026-04-28 19:21:59,313][    INFO] Iter: 100/522, LR: 0.0000040, Loss: 5.636
+[2026-04-28 19:22:35,110][    INFO] Iter: 200/522, LR: 0.0000040, Loss: 0.527
+[2026-04-28 19:23:10,955][    INFO] Iter: 300/522, LR: 0.0000040, Loss: 3.353
+[2026-04-28 19:23:46,705][    INFO] Iter: 400/522, LR: 0.0000040, Loss: 6.970
+[2026-04-28 19:24:22,478][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.23 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:24:22,708][    INFO] Iter: 500/522, LR: 0.0000040, Loss: 1.024
+[2026-04-28 19:24:50,787][    INFO] ==========================================================================================
+[2026-04-28 19:24:50,787][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:24:50,787][    INFO]    0.050,    1.963,    3.883
+[2026-04-28 19:24:50,787][    INFO] ==========================================================================================
+[2026-04-28 19:24:52,821][    INFO] ===========> Epoch: 22/100, s1: 0.053
+[2026-04-28 19:24:52,821][    INFO] ===========> Epoch: 22/100, MAE: 1.959, rmse: 3.872
+[2026-04-28 19:24:53,670][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.27 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:24:53,904][    INFO] Iter: 0/522, LR: 0.0000040, Loss: 4.215
+[2026-04-28 19:25:29,587][    INFO] Iter: 100/522, LR: 0.0000040, Loss: 5.644
+[2026-04-28 19:26:05,359][    INFO] Iter: 200/522, LR: 0.0000040, Loss: 0.392
+[2026-04-28 19:26:41,150][    INFO] Iter: 300/522, LR: 0.0000040, Loss: 3.296
+[2026-04-28 19:27:16,922][    INFO] Iter: 400/522, LR: 0.0000040, Loss: 6.764
+[2026-04-28 19:27:52,685][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.42 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:27:52,916][    INFO] Iter: 500/522, LR: 0.0000040, Loss: 0.988
+[2026-04-28 19:28:21,045][    INFO] ==========================================================================================
+[2026-04-28 19:28:21,045][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:28:21,045][    INFO]    0.053,    1.920,    3.809
+[2026-04-28 19:28:21,045][    INFO] ==========================================================================================
+[2026-04-28 19:28:22,988][    INFO] ===========> Epoch: 23/100, s1: 0.053
+[2026-04-28 19:28:22,988][    INFO] ===========> Epoch: 23/100, MAE: 1.920, rmse: 3.809
+[2026-04-28 19:28:23,869][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.48 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:28:24,102][    INFO] Iter: 0/522, LR: 0.0000040, Loss: 4.216
+[2026-04-28 19:28:59,784][    INFO] Iter: 100/522, LR: 0.0000039, Loss: 5.637
+[2026-04-28 19:29:35,535][    INFO] Iter: 200/522, LR: 0.0000039, Loss: 0.475
+[2026-04-28 19:30:11,328][    INFO] Iter: 300/522, LR: 0.0000039, Loss: 3.225
+[2026-04-28 19:30:47,188][    INFO] Iter: 400/522, LR: 0.0000039, Loss: 6.365
+[2026-04-28 19:31:23,011][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.25 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:31:23,242][    INFO] Iter: 500/522, LR: 0.0000039, Loss: 0.951
+[2026-04-28 19:31:51,343][    INFO] ==========================================================================================
+[2026-04-28 19:31:51,343][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:31:51,343][    INFO]    0.053,    1.926,    3.816
+[2026-04-28 19:31:51,343][    INFO] ==========================================================================================
+[2026-04-28 19:31:53,337][    INFO] ===========> Epoch: 24/100, s1: 0.053
+[2026-04-28 19:31:53,337][    INFO] ===========> Epoch: 24/100, MAE: 1.920, rmse: 3.809
+[2026-04-28 19:31:54,166][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.29 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:31:54,398][    INFO] Iter: 0/522, LR: 0.0000039, Loss: 4.187
+[2026-04-28 19:32:30,121][    INFO] Iter: 100/522, LR: 0.0000039, Loss: 5.562
+[2026-04-28 19:33:05,918][    INFO] Iter: 200/522, LR: 0.0000039, Loss: 0.510
+[2026-04-28 19:33:41,756][    INFO] Iter: 300/522, LR: 0.0000039, Loss: 3.344
+[2026-04-28 19:34:17,631][    INFO] Iter: 400/522, LR: 0.0000039, Loss: 6.777
+[2026-04-28 19:34:53,431][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 29.94 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:34:53,664][    INFO] Iter: 500/522, LR: 0.0000039, Loss: 0.913
+[2026-04-28 19:35:21,822][    INFO] ==========================================================================================
+[2026-04-28 19:35:21,822][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:35:21,822][    INFO]    0.051,    1.935,    3.834
+[2026-04-28 19:35:21,822][    INFO] ==========================================================================================
+[2026-04-28 19:35:23,810][    INFO] ===========> Epoch: 25/100, s1: 0.053
+[2026-04-28 19:35:23,810][    INFO] ===========> Epoch: 25/100, MAE: 1.920, rmse: 3.809
+[2026-04-28 19:35:24,607][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.23 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:35:24,840][    INFO] Iter: 0/522, LR: 0.0000039, Loss: 4.216
+[2026-04-28 19:36:00,490][    INFO] Iter: 100/522, LR: 0.0000039, Loss: 5.575
+[2026-04-28 19:36:36,274][    INFO] Iter: 200/522, LR: 0.0000038, Loss: 0.473
+[2026-04-28 19:37:12,071][    INFO] Iter: 300/522, LR: 0.0000038, Loss: 3.262
+[2026-04-28 19:37:47,842][    INFO] Iter: 400/522, LR: 0.0000038, Loss: 6.396
+[2026-04-28 19:38:23,541][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.64 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:38:23,773][    INFO] Iter: 500/522, LR: 0.0000038, Loss: 0.913
+[2026-04-28 19:38:51,905][    INFO] ==========================================================================================
+[2026-04-28 19:38:51,905][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:38:51,905][    INFO]    0.051,    1.930,    3.828
+[2026-04-28 19:38:51,905][    INFO] ==========================================================================================
+[2026-04-28 19:38:53,902][    INFO] ===========> Epoch: 26/100, s1: 0.053
+[2026-04-28 19:38:53,902][    INFO] ===========> Epoch: 26/100, MAE: 1.920, rmse: 3.809
+[2026-04-28 19:38:54,694][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.42 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:38:54,926][    INFO] Iter: 0/522, LR: 0.0000038, Loss: 4.151
+[2026-04-28 19:39:30,549][    INFO] Iter: 100/522, LR: 0.0000038, Loss: 5.569
+[2026-04-28 19:40:06,239][    INFO] Iter: 200/522, LR: 0.0000038, Loss: 0.524
+[2026-04-28 19:40:42,001][    INFO] Iter: 300/522, LR: 0.0000038, Loss: 3.240
+[2026-04-28 19:41:17,784][    INFO] Iter: 400/522, LR: 0.0000038, Loss: 6.317
+[2026-04-28 19:41:53,595][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.13 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:41:53,826][    INFO] Iter: 500/522, LR: 0.0000038, Loss: 0.910
+[2026-04-28 19:42:21,916][    INFO] ==========================================================================================
+[2026-04-28 19:42:21,916][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:42:21,916][    INFO]    0.056,    1.886,    3.761
+[2026-04-28 19:42:21,916][    INFO] ==========================================================================================
+[2026-04-28 19:42:23,774][    INFO] ===========> Epoch: 27/100, s1: 0.056
+[2026-04-28 19:42:23,774][    INFO] ===========> Epoch: 27/100, MAE: 1.886, rmse: 3.761
+[2026-04-28 19:42:24,613][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.77 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:42:24,844][    INFO] Iter: 0/522, LR: 0.0000038, Loss: 4.158
+[2026-04-28 19:43:00,483][    INFO] Iter: 100/522, LR: 0.0000038, Loss: 5.542
+[2026-04-28 19:43:36,238][    INFO] Iter: 200/522, LR: 0.0000037, Loss: 0.503
+[2026-04-28 19:44:12,005][    INFO] Iter: 300/522, LR: 0.0000037, Loss: 3.248
+[2026-04-28 19:44:47,868][    INFO] Iter: 400/522, LR: 0.0000037, Loss: 6.663
+[2026-04-28 19:45:23,687][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 29.25 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:45:23,919][    INFO] Iter: 500/522, LR: 0.0000037, Loss: 0.982
+[2026-04-28 19:45:52,066][    INFO] ==========================================================================================
+[2026-04-28 19:45:52,067][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:45:52,067][    INFO]    0.055,    1.902,    3.770
+[2026-04-28 19:45:52,067][    INFO] ==========================================================================================
+[2026-04-28 19:45:53,973][    INFO] ===========> Epoch: 28/100, s1: 0.056
+[2026-04-28 19:45:53,974][    INFO] ===========> Epoch: 28/100, MAE: 1.886, rmse: 3.761
+[2026-04-28 19:45:54,772][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.42 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:45:55,007][    INFO] Iter: 0/522, LR: 0.0000037, Loss: 4.176
+[2026-04-28 19:46:30,726][    INFO] Iter: 100/522, LR: 0.0000037, Loss: 5.556
+[2026-04-28 19:47:06,535][    INFO] Iter: 200/522, LR: 0.0000037, Loss: 0.668
+[2026-04-28 19:47:42,404][    INFO] Iter: 300/522, LR: 0.0000037, Loss: 3.373
+[2026-04-28 19:48:18,246][    INFO] Iter: 400/522, LR: 0.0000037, Loss: 6.129
+[2026-04-28 19:48:54,086][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 30.79 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:48:54,318][    INFO] Iter: 500/522, LR: 0.0000037, Loss: 0.946
+[2026-04-28 19:49:22,458][    INFO] ==========================================================================================
+[2026-04-28 19:49:22,458][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:49:22,458][    INFO]    0.056,    1.920,    3.796
+[2026-04-28 19:49:22,458][    INFO] ==========================================================================================
+[2026-04-28 19:49:24,385][    INFO] ===========> Epoch: 29/100, s1: 0.056
+[2026-04-28 19:49:24,385][    INFO] ===========> Epoch: 29/100, MAE: 1.886, rmse: 3.761
+[2026-04-28 19:49:25,247][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.37 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:49:25,480][    INFO] Iter: 0/522, LR: 0.0000037, Loss: 4.097
+[2026-04-28 19:50:01,158][    INFO] Iter: 100/522, LR: 0.0000037, Loss: 5.463
+[2026-04-28 19:50:36,914][    INFO] Iter: 200/522, LR: 0.0000037, Loss: 0.733
+[2026-04-28 19:51:12,728][    INFO] Iter: 300/522, LR: 0.0000036, Loss: 3.348
+[2026-04-28 19:51:48,572][    INFO] Iter: 400/522, LR: 0.0000036, Loss: 5.985
+[2026-04-28 19:52:24,381][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.01 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:52:24,612][    INFO] Iter: 500/522, LR: 0.0000036, Loss: 0.887
+[2026-04-28 19:52:52,730][    INFO] ==========================================================================================
+[2026-04-28 19:52:52,730][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:52:52,730][    INFO]    0.057,    1.871,    3.721
+[2026-04-28 19:52:52,730][    INFO] ==========================================================================================
+[2026-04-28 19:52:54,655][    INFO] ===========> Epoch: 30/100, s1: 0.057
+[2026-04-28 19:52:54,655][    INFO] ===========> Epoch: 30/100, MAE: 1.871, rmse: 3.721
+[2026-04-28 19:52:55,596][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.38 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:52:55,830][    INFO] Iter: 0/522, LR: 0.0000036, Loss: 4.068
+[2026-04-28 19:53:31,490][    INFO] Iter: 100/522, LR: 0.0000036, Loss: 5.539
+[2026-04-28 19:54:07,290][    INFO] Iter: 200/522, LR: 0.0000036, Loss: 0.406
+[2026-04-28 19:54:43,159][    INFO] Iter: 300/522, LR: 0.0000036, Loss: 3.301
+[2026-04-28 19:55:19,025][    INFO] Iter: 400/522, LR: 0.0000036, Loss: 6.211
+[2026-04-28 19:55:54,803][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 28.62 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:55:55,033][    INFO] Iter: 500/522, LR: 0.0000036, Loss: 0.924
+[2026-04-28 19:56:23,268][    INFO] ==========================================================================================
+[2026-04-28 19:56:23,268][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:56:23,268][    INFO]    0.060,    1.828,    3.644
+[2026-04-28 19:56:23,268][    INFO] ==========================================================================================
+[2026-04-28 19:56:25,162][    INFO] ===========> Epoch: 31/100, s1: 0.060
+[2026-04-28 19:56:25,162][    INFO] ===========> Epoch: 31/100, MAE: 1.828, rmse: 3.644
+[2026-04-28 19:56:26,054][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.77 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:56:26,291][    INFO] Iter: 0/522, LR: 0.0000036, Loss: 4.072
+[2026-04-28 19:57:02,039][    INFO] Iter: 100/522, LR: 0.0000036, Loss: 5.591
+[2026-04-28 19:57:37,847][    INFO] Iter: 200/522, LR: 0.0000036, Loss: 0.550
+[2026-04-28 19:58:13,719][    INFO] Iter: 300/522, LR: 0.0000036, Loss: 3.168
+[2026-04-28 19:58:49,555][    INFO] Iter: 400/522, LR: 0.0000035, Loss: 6.064
+[2026-04-28 19:59:25,340][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.78 | GT Min: -0.53, Max: 25.16
+[2026-04-28 19:59:25,571][    INFO] Iter: 500/522, LR: 0.0000035, Loss: 0.934
+[2026-04-28 19:59:53,813][    INFO] ==========================================================================================
+[2026-04-28 19:59:53,814][    INFO]       s1,      MAE,     rmse
+[2026-04-28 19:59:53,814][    INFO]    0.060,    1.829,    3.638
+[2026-04-28 19:59:53,814][    INFO] ==========================================================================================
+[2026-04-28 19:59:55,701][    INFO] ===========> Epoch: 32/100, s1: 0.060
+[2026-04-28 19:59:55,701][    INFO] ===========> Epoch: 32/100, MAE: 1.828, rmse: 3.638
+[2026-04-28 19:59:56,498][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.15 | GT Min: -0.28, Max: 29.50
+[2026-04-28 19:59:56,730][    INFO] Iter: 0/522, LR: 0.0000035, Loss: 4.006
+[2026-04-28 20:00:32,439][    INFO] Iter: 100/522, LR: 0.0000035, Loss: 5.397
+[2026-04-28 20:01:08,271][    INFO] Iter: 200/522, LR: 0.0000035, Loss: 0.444
+[2026-04-28 20:01:44,158][    INFO] Iter: 300/522, LR: 0.0000035, Loss: 3.171
+[2026-04-28 20:02:20,054][    INFO] Iter: 400/522, LR: 0.0000035, Loss: 6.022
+[2026-04-28 20:02:55,946][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 30.79 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:02:56,178][    INFO] Iter: 500/522, LR: 0.0000035, Loss: 0.924
+[2026-04-28 20:03:24,352][    INFO] ==========================================================================================
+[2026-04-28 20:03:24,353][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:03:24,353][    INFO]    0.058,    1.833,    3.660
+[2026-04-28 20:03:24,353][    INFO] ==========================================================================================
+[2026-04-28 20:03:26,240][    INFO] ===========> Epoch: 33/100, s1: 0.060
+[2026-04-28 20:03:26,240][    INFO] ===========> Epoch: 33/100, MAE: 1.828, rmse: 3.638
+[2026-04-28 20:03:27,051][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.29 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:03:27,284][    INFO] Iter: 0/522, LR: 0.0000035, Loss: 4.086
+[2026-04-28 20:04:03,075][    INFO] Iter: 100/522, LR: 0.0000035, Loss: 5.361
+[2026-04-28 20:04:38,913][    INFO] Iter: 200/522, LR: 0.0000035, Loss: 0.394
+[2026-04-28 20:05:14,792][    INFO] Iter: 300/522, LR: 0.0000035, Loss: 3.305
+[2026-04-28 20:05:50,714][    INFO] Iter: 400/522, LR: 0.0000035, Loss: 5.994
+[2026-04-28 20:06:26,580][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.75 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:06:26,814][    INFO] Iter: 500/522, LR: 0.0000034, Loss: 0.860
+[2026-04-28 20:06:55,016][    INFO] ==========================================================================================
+[2026-04-28 20:06:55,016][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:06:55,017][    INFO]    0.062,    1.798,    3.590
+[2026-04-28 20:06:55,017][    INFO] ==========================================================================================
+[2026-04-28 20:06:56,899][    INFO] ===========> Epoch: 34/100, s1: 0.062
+[2026-04-28 20:06:56,899][    INFO] ===========> Epoch: 34/100, MAE: 1.798, rmse: 3.590
+[2026-04-28 20:06:57,984][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.45 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:06:58,225][    INFO] Iter: 0/522, LR: 0.0000034, Loss: 3.996
+[2026-04-28 20:07:33,963][    INFO] Iter: 100/522, LR: 0.0000034, Loss: 5.415
+[2026-04-28 20:08:09,767][    INFO] Iter: 200/522, LR: 0.0000034, Loss: 0.446
+[2026-04-28 20:08:45,685][    INFO] Iter: 300/522, LR: 0.0000034, Loss: 3.112
+[2026-04-28 20:09:21,603][    INFO] Iter: 400/522, LR: 0.0000034, Loss: 6.181
+[2026-04-28 20:09:57,436][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.81 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:09:57,667][    INFO] Iter: 500/522, LR: 0.0000034, Loss: 0.877
+[2026-04-28 20:10:25,864][    INFO] ==========================================================================================
+[2026-04-28 20:10:25,865][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:10:25,865][    INFO]    0.062,    1.781,    3.571
+[2026-04-28 20:10:25,865][    INFO] ==========================================================================================
+[2026-04-28 20:10:27,778][    INFO] ===========> Epoch: 35/100, s1: 0.062
+[2026-04-28 20:10:27,778][    INFO] ===========> Epoch: 35/100, MAE: 1.781, rmse: 3.571
+[2026-04-28 20:10:28,639][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.95 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:10:28,871][    INFO] Iter: 0/522, LR: 0.0000034, Loss: 3.988
+[2026-04-28 20:11:04,565][    INFO] Iter: 100/522, LR: 0.0000034, Loss: 5.654
+[2026-04-28 20:11:40,382][    INFO] Iter: 200/522, LR: 0.0000034, Loss: 0.487
+[2026-04-28 20:12:16,210][    INFO] Iter: 300/522, LR: 0.0000034, Loss: 3.254
+[2026-04-28 20:12:52,124][    INFO] Iter: 400/522, LR: 0.0000034, Loss: 6.050
+[2026-04-28 20:13:28,016][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.39 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:13:28,247][    INFO] Iter: 500/522, LR: 0.0000033, Loss: 0.863
+[2026-04-28 20:13:56,969][    INFO] ==========================================================================================
+[2026-04-28 20:13:56,970][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:13:56,970][    INFO]    0.064,    1.790,    3.589
+[2026-04-28 20:13:56,970][    INFO] ==========================================================================================
+[2026-04-28 20:13:59,051][    INFO] ===========> Epoch: 36/100, s1: 0.064
+[2026-04-28 20:13:59,051][    INFO] ===========> Epoch: 36/100, MAE: 1.781, rmse: 3.571
+[2026-04-28 20:13:59,904][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.58 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:14:00,138][    INFO] Iter: 0/522, LR: 0.0000033, Loss: 4.001
+[2026-04-28 20:14:35,899][    INFO] Iter: 100/522, LR: 0.0000033, Loss: 5.607
+[2026-04-28 20:15:11,720][    INFO] Iter: 200/522, LR: 0.0000033, Loss: 0.424
+[2026-04-28 20:15:47,581][    INFO] Iter: 300/522, LR: 0.0000033, Loss: 3.173
+[2026-04-28 20:16:23,443][    INFO] Iter: 400/522, LR: 0.0000033, Loss: 5.691
+[2026-04-28 20:16:59,311][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.99 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:16:59,542][    INFO] Iter: 500/522, LR: 0.0000033, Loss: 0.886
+[2026-04-28 20:17:27,728][    INFO] ==========================================================================================
+[2026-04-28 20:17:27,728][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:17:27,728][    INFO]    0.065,    1.725,    3.463
+[2026-04-28 20:17:27,728][    INFO] ==========================================================================================
+[2026-04-28 20:17:29,693][    INFO] ===========> Epoch: 37/100, s1: 0.065
+[2026-04-28 20:17:29,693][    INFO] ===========> Epoch: 37/100, MAE: 1.725, rmse: 3.463
+[2026-04-28 20:17:30,504][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.56 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:17:30,738][    INFO] Iter: 0/522, LR: 0.0000033, Loss: 3.972
+[2026-04-28 20:18:06,404][    INFO] Iter: 100/522, LR: 0.0000033, Loss: 5.877
+[2026-04-28 20:18:42,153][    INFO] Iter: 200/522, LR: 0.0000033, Loss: 0.461
+[2026-04-28 20:19:18,005][    INFO] Iter: 300/522, LR: 0.0000033, Loss: 3.159
+[2026-04-28 20:19:53,895][    INFO] Iter: 400/522, LR: 0.0000033, Loss: 5.962
+[2026-04-28 20:20:29,732][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 22.20 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:20:29,963][    INFO] Iter: 500/522, LR: 0.0000033, Loss: 0.888
+[2026-04-28 20:20:58,179][    INFO] ==========================================================================================
+[2026-04-28 20:20:58,180][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:20:58,180][    INFO]    0.066,    1.738,    3.484
+[2026-04-28 20:20:58,180][    INFO] ==========================================================================================
+[2026-04-28 20:21:00,142][    INFO] ===========> Epoch: 38/100, s1: 0.066
+[2026-04-28 20:21:00,142][    INFO] ===========> Epoch: 38/100, MAE: 1.725, rmse: 3.463
+[2026-04-28 20:21:01,002][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.40 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:21:01,236][    INFO] Iter: 0/522, LR: 0.0000033, Loss: 3.964
+[2026-04-28 20:21:36,948][    INFO] Iter: 100/522, LR: 0.0000032, Loss: 5.609
+[2026-04-28 20:22:12,740][    INFO] Iter: 200/522, LR: 0.0000032, Loss: 0.622
+[2026-04-28 20:22:48,558][    INFO] Iter: 300/522, LR: 0.0000032, Loss: 3.264
+[2026-04-28 20:23:24,394][    INFO] Iter: 400/522, LR: 0.0000032, Loss: 5.619
+[2026-04-28 20:24:00,227][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.80 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:24:00,458][    INFO] Iter: 500/522, LR: 0.0000032, Loss: 0.921
+[2026-04-28 20:24:28,637][    INFO] ==========================================================================================
+[2026-04-28 20:24:28,638][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:24:28,638][    INFO]    0.063,    1.757,    3.515
+[2026-04-28 20:24:28,638][    INFO] ==========================================================================================
+[2026-04-28 20:24:30,379][    INFO] ===========> Epoch: 39/100, s1: 0.066
+[2026-04-28 20:24:30,380][    INFO] ===========> Epoch: 39/100, MAE: 1.725, rmse: 3.463
+[2026-04-28 20:24:31,166][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.81 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:24:31,399][    INFO] Iter: 0/522, LR: 0.0000032, Loss: 3.943
+[2026-04-28 20:25:07,159][    INFO] Iter: 100/522, LR: 0.0000032, Loss: 5.783
+[2026-04-28 20:25:42,982][    INFO] Iter: 200/522, LR: 0.0000032, Loss: 0.482
+[2026-04-28 20:26:18,836][    INFO] Iter: 300/522, LR: 0.0000032, Loss: 3.136
+[2026-04-28 20:26:54,727][    INFO] Iter: 400/522, LR: 0.0000032, Loss: 6.368
+[2026-04-28 20:27:30,561][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 19.56 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:27:30,793][    INFO] Iter: 500/522, LR: 0.0000032, Loss: 0.897
+[2026-04-28 20:27:58,943][    INFO] ==========================================================================================
+[2026-04-28 20:27:58,944][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:27:58,944][    INFO]    0.063,    1.789,    3.580
+[2026-04-28 20:27:58,944][    INFO] ==========================================================================================
+[2026-04-28 20:28:00,912][    INFO] ===========> Epoch: 40/100, s1: 0.066
+[2026-04-28 20:28:00,912][    INFO] ===========> Epoch: 40/100, MAE: 1.725, rmse: 3.463
+[2026-04-28 20:28:01,707][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.57 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:28:01,940][    INFO] Iter: 0/522, LR: 0.0000032, Loss: 4.133
+[2026-04-28 20:28:37,658][    INFO] Iter: 100/522, LR: 0.0000031, Loss: 5.665
+[2026-04-28 20:29:13,465][    INFO] Iter: 200/522, LR: 0.0000031, Loss: 0.627
+[2026-04-28 20:29:49,290][    INFO] Iter: 300/522, LR: 0.0000031, Loss: 3.159
+[2026-04-28 20:30:25,113][    INFO] Iter: 400/522, LR: 0.0000031, Loss: 5.831
+[2026-04-28 20:31:00,929][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.55 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:31:01,162][    INFO] Iter: 500/522, LR: 0.0000031, Loss: 0.888
+[2026-04-28 20:31:29,353][    INFO] ==========================================================================================
+[2026-04-28 20:31:29,353][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:31:29,353][    INFO]    0.064,    1.756,    3.523
+[2026-04-28 20:31:29,353][    INFO] ==========================================================================================
+[2026-04-28 20:31:31,293][    INFO] ===========> Epoch: 41/100, s1: 0.066
+[2026-04-28 20:31:31,293][    INFO] ===========> Epoch: 41/100, MAE: 1.725, rmse: 3.463
+[2026-04-28 20:31:32,134][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.48 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:31:32,367][    INFO] Iter: 0/522, LR: 0.0000031, Loss: 4.073
+[2026-04-28 20:32:08,047][    INFO] Iter: 100/522, LR: 0.0000031, Loss: 5.576
+[2026-04-28 20:32:43,812][    INFO] Iter: 200/522, LR: 0.0000031, Loss: 0.408
+[2026-04-28 20:33:19,599][    INFO] Iter: 300/522, LR: 0.0000031, Loss: 3.119
+[2026-04-28 20:33:55,439][    INFO] Iter: 400/522, LR: 0.0000031, Loss: 6.229
+[2026-04-28 20:34:31,286][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.61 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:34:31,517][    INFO] Iter: 500/522, LR: 0.0000031, Loss: 0.871
+[2026-04-28 20:34:59,673][    INFO] ==========================================================================================
+[2026-04-28 20:34:59,673][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:34:59,673][    INFO]    0.069,    1.694,    3.419
+[2026-04-28 20:34:59,673][    INFO] ==========================================================================================
+[2026-04-28 20:35:01,583][    INFO] ===========> Epoch: 42/100, s1: 0.069
+[2026-04-28 20:35:01,583][    INFO] ===========> Epoch: 42/100, MAE: 1.694, rmse: 3.419
+[2026-04-28 20:35:02,459][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.25 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:35:02,693][    INFO] Iter: 0/522, LR: 0.0000031, Loss: 3.918
+[2026-04-28 20:35:38,398][    INFO] Iter: 100/522, LR: 0.0000031, Loss: 5.762
+[2026-04-28 20:36:14,155][    INFO] Iter: 200/522, LR: 0.0000030, Loss: 0.502
+[2026-04-28 20:36:49,965][    INFO] Iter: 300/522, LR: 0.0000030, Loss: 3.065
+[2026-04-28 20:37:25,789][    INFO] Iter: 400/522, LR: 0.0000030, Loss: 5.434
+[2026-04-28 20:38:01,596][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 29.83 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:38:01,828][    INFO] Iter: 500/522, LR: 0.0000030, Loss: 0.912
+[2026-04-28 20:38:30,017][    INFO] ==========================================================================================
+[2026-04-28 20:38:30,017][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:38:30,017][    INFO]    0.069,    1.688,    3.403
+[2026-04-28 20:38:30,017][    INFO] ==========================================================================================
+[2026-04-28 20:38:31,966][    INFO] ===========> Epoch: 43/100, s1: 0.069
+[2026-04-28 20:38:31,966][    INFO] ===========> Epoch: 43/100, MAE: 1.688, rmse: 3.403
+[2026-04-28 20:38:32,858][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.13 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:38:33,091][    INFO] Iter: 0/522, LR: 0.0000030, Loss: 4.008
+[2026-04-28 20:39:08,742][    INFO] Iter: 100/522, LR: 0.0000030, Loss: 5.520
+[2026-04-28 20:39:44,556][    INFO] Iter: 200/522, LR: 0.0000030, Loss: 0.501
+[2026-04-28 20:40:20,390][    INFO] Iter: 300/522, LR: 0.0000030, Loss: 3.062
+[2026-04-28 20:40:56,206][    INFO] Iter: 400/522, LR: 0.0000030, Loss: 5.597
+[2026-04-28 20:41:32,058][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.60 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:41:32,291][    INFO] Iter: 500/522, LR: 0.0000030, Loss: 0.891
+[2026-04-28 20:42:00,411][    INFO] ==========================================================================================
+[2026-04-28 20:42:00,412][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:42:00,412][    INFO]    0.067,    1.734,    3.481
+[2026-04-28 20:42:00,412][    INFO] ==========================================================================================
+[2026-04-28 20:42:02,438][    INFO] ===========> Epoch: 44/100, s1: 0.069
+[2026-04-28 20:42:02,438][    INFO] ===========> Epoch: 44/100, MAE: 1.688, rmse: 3.403
+[2026-04-28 20:42:03,254][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 15.97 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:42:03,487][    INFO] Iter: 0/522, LR: 0.0000030, Loss: 4.048
+[2026-04-28 20:42:39,109][    INFO] Iter: 100/522, LR: 0.0000030, Loss: 5.647
+[2026-04-28 20:43:14,849][    INFO] Iter: 200/522, LR: 0.0000029, Loss: 0.546
+[2026-04-28 20:43:50,654][    INFO] Iter: 300/522, LR: 0.0000029, Loss: 3.157
+[2026-04-28 20:44:26,499][    INFO] Iter: 400/522, LR: 0.0000029, Loss: 5.566
+[2026-04-28 20:45:02,222][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 30.16 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:45:02,452][    INFO] Iter: 500/522, LR: 0.0000029, Loss: 1.005
+[2026-04-28 20:45:30,642][    INFO] ==========================================================================================
+[2026-04-28 20:45:30,642][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:45:30,642][    INFO]    0.071,    1.701,    3.420
+[2026-04-28 20:45:30,642][    INFO] ==========================================================================================
+[2026-04-28 20:45:32,550][    INFO] ===========> Epoch: 45/100, s1: 0.071
+[2026-04-28 20:45:32,550][    INFO] ===========> Epoch: 45/100, MAE: 1.688, rmse: 3.403
+[2026-04-28 20:45:33,390][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.38 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:45:33,622][    INFO] Iter: 0/522, LR: 0.0000029, Loss: 4.006
+[2026-04-28 20:46:09,323][    INFO] Iter: 100/522, LR: 0.0000029, Loss: 5.405
+[2026-04-28 20:46:45,115][    INFO] Iter: 200/522, LR: 0.0000029, Loss: 0.380
+[2026-04-28 20:47:20,963][    INFO] Iter: 300/522, LR: 0.0000029, Loss: 3.089
+[2026-04-28 20:47:56,748][    INFO] Iter: 400/522, LR: 0.0000029, Loss: 5.169
+[2026-04-28 20:48:32,537][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.75 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:48:32,768][    INFO] Iter: 500/522, LR: 0.0000029, Loss: 0.907
+[2026-04-28 20:49:00,895][    INFO] ==========================================================================================
+[2026-04-28 20:49:00,896][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:49:00,896][    INFO]    0.070,    1.674,    3.379
+[2026-04-28 20:49:00,896][    INFO] ==========================================================================================
+[2026-04-28 20:49:02,778][    INFO] ===========> Epoch: 46/100, s1: 0.071
+[2026-04-28 20:49:02,778][    INFO] ===========> Epoch: 46/100, MAE: 1.674, rmse: 3.379
+[2026-04-28 20:49:03,637][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.61 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:49:03,869][    INFO] Iter: 0/522, LR: 0.0000029, Loss: 3.974
+[2026-04-28 20:49:39,534][    INFO] Iter: 100/522, LR: 0.0000029, Loss: 5.398
+[2026-04-28 20:50:15,335][    INFO] Iter: 200/522, LR: 0.0000029, Loss: 0.377
+[2026-04-28 20:50:51,101][    INFO] Iter: 300/522, LR: 0.0000028, Loss: 3.165
+[2026-04-28 20:51:26,929][    INFO] Iter: 400/522, LR: 0.0000028, Loss: 5.379
+[2026-04-28 20:52:02,747][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.22 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:52:02,978][    INFO] Iter: 500/522, LR: 0.0000028, Loss: 0.881
+[2026-04-28 20:52:31,114][    INFO] ==========================================================================================
+[2026-04-28 20:52:31,114][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:52:31,114][    INFO]    0.070,    1.647,    3.331
+[2026-04-28 20:52:31,114][    INFO] ==========================================================================================
+[2026-04-28 20:52:33,056][    INFO] ===========> Epoch: 47/100, s1: 0.071
+[2026-04-28 20:52:33,056][    INFO] ===========> Epoch: 47/100, MAE: 1.647, rmse: 3.331
+[2026-04-28 20:52:33,857][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.62 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:52:34,091][    INFO] Iter: 0/522, LR: 0.0000028, Loss: 3.878
+[2026-04-28 20:53:09,771][    INFO] Iter: 100/522, LR: 0.0000028, Loss: 5.502
+[2026-04-28 20:53:45,561][    INFO] Iter: 200/522, LR: 0.0000028, Loss: 0.391
+[2026-04-28 20:54:21,375][    INFO] Iter: 300/522, LR: 0.0000028, Loss: 3.115
+[2026-04-28 20:54:57,191][    INFO] Iter: 400/522, LR: 0.0000028, Loss: 5.005
+[2026-04-28 20:55:32,924][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.00 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:55:33,156][    INFO] Iter: 500/522, LR: 0.0000028, Loss: 0.887
+[2026-04-28 20:56:01,258][    INFO] ==========================================================================================
+[2026-04-28 20:56:01,259][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:56:01,259][    INFO]    0.071,    1.667,    3.376
+[2026-04-28 20:56:01,259][    INFO] ==========================================================================================
+[2026-04-28 20:56:03,088][    INFO] ===========> Epoch: 48/100, s1: 0.071
+[2026-04-28 20:56:03,088][    INFO] ===========> Epoch: 48/100, MAE: 1.647, rmse: 3.331
+[2026-04-28 20:56:03,928][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.37 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:56:04,160][    INFO] Iter: 0/522, LR: 0.0000028, Loss: 3.982
+[2026-04-28 20:56:39,842][    INFO] Iter: 100/522, LR: 0.0000028, Loss: 5.396
+[2026-04-28 20:57:15,601][    INFO] Iter: 200/522, LR: 0.0000028, Loss: 0.385
+[2026-04-28 20:57:51,352][    INFO] Iter: 300/522, LR: 0.0000027, Loss: 3.077
+[2026-04-28 20:58:27,174][    INFO] Iter: 400/522, LR: 0.0000027, Loss: 4.767
+[2026-04-28 20:59:02,937][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.58 | GT Min: -0.53, Max: 25.16
+[2026-04-28 20:59:03,169][    INFO] Iter: 500/522, LR: 0.0000027, Loss: 0.891
+[2026-04-28 20:59:31,325][    INFO] ==========================================================================================
+[2026-04-28 20:59:31,326][    INFO]       s1,      MAE,     rmse
+[2026-04-28 20:59:31,326][    INFO]    0.069,    1.703,    3.436
+[2026-04-28 20:59:31,326][    INFO] ==========================================================================================
+[2026-04-28 20:59:33,288][    INFO] ===========> Epoch: 49/100, s1: 0.071
+[2026-04-28 20:59:33,288][    INFO] ===========> Epoch: 49/100, MAE: 1.647, rmse: 3.331
+[2026-04-28 20:59:34,122][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.61 | GT Min: -0.28, Max: 29.50
+[2026-04-28 20:59:34,354][    INFO] Iter: 0/522, LR: 0.0000027, Loss: 3.978
+[2026-04-28 21:00:09,952][    INFO] Iter: 100/522, LR: 0.0000027, Loss: 5.286
+[2026-04-28 21:00:45,719][    INFO] Iter: 200/522, LR: 0.0000027, Loss: 0.364
+[2026-04-28 21:01:21,518][    INFO] Iter: 300/522, LR: 0.0000027, Loss: 3.187
+[2026-04-28 21:01:57,312][    INFO] Iter: 400/522, LR: 0.0000027, Loss: 4.911
+[2026-04-28 21:02:33,050][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.59 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:02:33,283][    INFO] Iter: 500/522, LR: 0.0000027, Loss: 0.853
+[2026-04-28 21:03:01,392][    INFO] ==========================================================================================
+[2026-04-28 21:03:01,392][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:03:01,392][    INFO]    0.064,    1.746,    3.519
+[2026-04-28 21:03:01,392][    INFO] ==========================================================================================
+[2026-04-28 21:03:03,289][    INFO] ===========> Epoch: 50/100, s1: 0.071
+[2026-04-28 21:03:03,289][    INFO] ===========> Epoch: 50/100, MAE: 1.647, rmse: 3.331
+[2026-04-28 21:03:04,158][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.50 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:03:04,391][    INFO] Iter: 0/522, LR: 0.0000027, Loss: 3.972
+[2026-04-28 21:03:40,148][    INFO] Iter: 100/522, LR: 0.0000027, Loss: 5.295
+[2026-04-28 21:04:15,980][    INFO] Iter: 200/522, LR: 0.0000027, Loss: 0.352
+[2026-04-28 21:04:51,840][    INFO] Iter: 300/522, LR: 0.0000027, Loss: 3.126
+[2026-04-28 21:05:27,709][    INFO] Iter: 400/522, LR: 0.0000026, Loss: 5.222
+[2026-04-28 21:06:03,536][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.93 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:06:03,768][    INFO] Iter: 500/522, LR: 0.0000026, Loss: 0.862
+[2026-04-28 21:06:31,929][    INFO] ==========================================================================================
+[2026-04-28 21:06:31,929][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:06:31,929][    INFO]    0.064,    1.786,    3.576
+[2026-04-28 21:06:31,929][    INFO] ==========================================================================================
+[2026-04-28 21:06:33,910][    INFO] ===========> Epoch: 51/100, s1: 0.071
+[2026-04-28 21:06:33,911][    INFO] ===========> Epoch: 51/100, MAE: 1.647, rmse: 3.331
+[2026-04-28 21:06:34,714][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.19 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:06:34,947][    INFO] Iter: 0/522, LR: 0.0000026, Loss: 3.975
+[2026-04-28 21:07:10,647][    INFO] Iter: 100/522, LR: 0.0000026, Loss: 5.519
+[2026-04-28 21:07:46,451][    INFO] Iter: 200/522, LR: 0.0000026, Loss: 0.366
+[2026-04-28 21:08:22,287][    INFO] Iter: 300/522, LR: 0.0000026, Loss: 3.125
+[2026-04-28 21:08:58,170][    INFO] Iter: 400/522, LR: 0.0000026, Loss: 5.291
+[2026-04-28 21:09:34,014][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.64 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:09:34,246][    INFO] Iter: 500/522, LR: 0.0000026, Loss: 0.951
+[2026-04-28 21:10:02,459][    INFO] ==========================================================================================
+[2026-04-28 21:10:02,459][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:10:02,459][    INFO]    0.069,    1.648,    3.322
+[2026-04-28 21:10:02,459][    INFO] ==========================================================================================
+[2026-04-28 21:10:04,391][    INFO] ===========> Epoch: 52/100, s1: 0.071
+[2026-04-28 21:10:04,392][    INFO] ===========> Epoch: 52/100, MAE: 1.647, rmse: 3.322
+[2026-04-28 21:10:05,218][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 19.20 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:10:05,452][    INFO] Iter: 0/522, LR: 0.0000026, Loss: 3.944
+[2026-04-28 21:10:41,208][    INFO] Iter: 100/522, LR: 0.0000026, Loss: 5.192
+[2026-04-28 21:11:17,002][    INFO] Iter: 200/522, LR: 0.0000026, Loss: 0.368
+[2026-04-28 21:11:52,795][    INFO] Iter: 300/522, LR: 0.0000026, Loss: 3.201
+[2026-04-28 21:12:28,730][    INFO] Iter: 400/522, LR: 0.0000025, Loss: 4.816
+[2026-04-28 21:13:04,653][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.37 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:13:04,884][    INFO] Iter: 500/522, LR: 0.0000025, Loss: 0.888
+[2026-04-28 21:13:33,101][    INFO] ==========================================================================================
+[2026-04-28 21:13:33,101][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:13:33,101][    INFO]    0.072,    1.593,    3.228
+[2026-04-28 21:13:33,101][    INFO] ==========================================================================================
+[2026-04-28 21:13:34,988][    INFO] ===========> Epoch: 53/100, s1: 0.072
+[2026-04-28 21:13:34,988][    INFO] ===========> Epoch: 53/100, MAE: 1.593, rmse: 3.228
+[2026-04-28 21:13:35,860][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.26 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:13:36,093][    INFO] Iter: 0/522, LR: 0.0000025, Loss: 3.927
+[2026-04-28 21:14:11,813][    INFO] Iter: 100/522, LR: 0.0000025, Loss: 5.461
+[2026-04-28 21:14:47,633][    INFO] Iter: 200/522, LR: 0.0000025, Loss: 0.371
+[2026-04-28 21:15:23,480][    INFO] Iter: 300/522, LR: 0.0000025, Loss: 3.057
+[2026-04-28 21:15:59,371][    INFO] Iter: 400/522, LR: 0.0000025, Loss: 4.623
+[2026-04-28 21:16:35,164][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 29.17 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:16:35,396][    INFO] Iter: 500/522, LR: 0.0000025, Loss: 0.867
+[2026-04-28 21:17:03,565][    INFO] ==========================================================================================
+[2026-04-28 21:17:03,565][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:17:03,565][    INFO]    0.073,    1.593,    3.229
+[2026-04-28 21:17:03,565][    INFO] ==========================================================================================
+[2026-04-28 21:17:05,624][    INFO] ===========> Epoch: 54/100, s1: 0.073
+[2026-04-28 21:17:05,624][    INFO] ===========> Epoch: 54/100, MAE: 1.593, rmse: 3.228
+[2026-04-28 21:17:06,475][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.96 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:17:06,707][    INFO] Iter: 0/522, LR: 0.0000025, Loss: 3.897
+[2026-04-28 21:17:42,472][    INFO] Iter: 100/522, LR: 0.0000025, Loss: 6.087
+[2026-04-28 21:18:18,305][    INFO] Iter: 200/522, LR: 0.0000025, Loss: 0.340
+[2026-04-28 21:18:54,170][    INFO] Iter: 300/522, LR: 0.0000025, Loss: 3.147
+[2026-04-28 21:19:30,010][    INFO] Iter: 400/522, LR: 0.0000024, Loss: 4.591
+[2026-04-28 21:20:05,814][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.36 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:20:06,048][    INFO] Iter: 500/522, LR: 0.0000024, Loss: 0.824
+[2026-04-28 21:20:34,222][    INFO] ==========================================================================================
+[2026-04-28 21:20:34,222][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:20:34,222][    INFO]    0.072,    1.624,    3.297
+[2026-04-28 21:20:34,222][    INFO] ==========================================================================================
+[2026-04-28 21:20:36,181][    INFO] ===========> Epoch: 55/100, s1: 0.073
+[2026-04-28 21:20:36,182][    INFO] ===========> Epoch: 55/100, MAE: 1.593, rmse: 3.228
+[2026-04-28 21:20:37,008][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.05 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:20:37,241][    INFO] Iter: 0/522, LR: 0.0000024, Loss: 3.907
+[2026-04-28 21:21:12,969][    INFO] Iter: 100/522, LR: 0.0000024, Loss: 5.636
+[2026-04-28 21:21:48,842][    INFO] Iter: 200/522, LR: 0.0000024, Loss: 0.349
+[2026-04-28 21:22:24,759][    INFO] Iter: 300/522, LR: 0.0000024, Loss: 3.071
+[2026-04-28 21:23:00,610][    INFO] Iter: 400/522, LR: 0.0000024, Loss: 4.652
+[2026-04-28 21:23:36,496][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.85 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:23:36,729][    INFO] Iter: 500/522, LR: 0.0000024, Loss: 0.830
+[2026-04-28 21:24:04,978][    INFO] ==========================================================================================
+[2026-04-28 21:24:04,978][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:24:04,978][    INFO]    0.073,    1.620,    3.295
+[2026-04-28 21:24:04,978][    INFO] ==========================================================================================
+[2026-04-28 21:24:06,917][    INFO] ===========> Epoch: 56/100, s1: 0.073
+[2026-04-28 21:24:06,917][    INFO] ===========> Epoch: 56/100, MAE: 1.593, rmse: 3.228
+[2026-04-28 21:24:07,849][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.16 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:24:08,083][    INFO] Iter: 0/522, LR: 0.0000024, Loss: 3.893
+[2026-04-28 21:24:43,827][    INFO] Iter: 100/522, LR: 0.0000024, Loss: 5.778
+[2026-04-28 21:25:19,611][    INFO] Iter: 200/522, LR: 0.0000024, Loss: 0.354
+[2026-04-28 21:25:55,413][    INFO] Iter: 300/522, LR: 0.0000024, Loss: 3.067
+[2026-04-28 21:26:31,260][    INFO] Iter: 400/522, LR: 0.0000024, Loss: 4.507
+[2026-04-28 21:27:07,018][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.16 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:27:07,249][    INFO] Iter: 500/522, LR: 0.0000023, Loss: 0.815
+[2026-04-28 21:27:35,452][    INFO] ==========================================================================================
+[2026-04-28 21:27:35,452][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:27:35,452][    INFO]    0.074,    1.567,    3.188
+[2026-04-28 21:27:35,452][    INFO] ==========================================================================================
+[2026-04-28 21:27:37,395][    INFO] ===========> Epoch: 57/100, s1: 0.074
+[2026-04-28 21:27:37,395][    INFO] ===========> Epoch: 57/100, MAE: 1.567, rmse: 3.188
+[2026-04-28 21:27:38,229][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.95 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:27:38,463][    INFO] Iter: 0/522, LR: 0.0000023, Loss: 3.899
+[2026-04-28 21:28:14,148][    INFO] Iter: 100/522, LR: 0.0000023, Loss: 5.249
+[2026-04-28 21:28:49,948][    INFO] Iter: 200/522, LR: 0.0000023, Loss: 0.340
+[2026-04-28 21:29:25,744][    INFO] Iter: 300/522, LR: 0.0000023, Loss: 3.015
+[2026-04-28 21:30:01,564][    INFO] Iter: 400/522, LR: 0.0000023, Loss: 4.337
+[2026-04-28 21:30:37,359][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.74 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:30:37,590][    INFO] Iter: 500/522, LR: 0.0000023, Loss: 0.823
+[2026-04-28 21:31:05,764][    INFO] ==========================================================================================
+[2026-04-28 21:31:05,764][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:31:05,764][    INFO]    0.075,    1.602,    3.253
+[2026-04-28 21:31:05,764][    INFO] ==========================================================================================
+[2026-04-28 21:31:07,846][    INFO] ===========> Epoch: 58/100, s1: 0.075
+[2026-04-28 21:31:07,847][    INFO] ===========> Epoch: 58/100, MAE: 1.567, rmse: 3.188
+[2026-04-28 21:31:08,689][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.31 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:31:08,921][    INFO] Iter: 0/522, LR: 0.0000023, Loss: 3.863
+[2026-04-28 21:31:44,605][    INFO] Iter: 100/522, LR: 0.0000023, Loss: 5.268
+[2026-04-28 21:32:20,380][    INFO] Iter: 200/522, LR: 0.0000023, Loss: 0.368
+[2026-04-28 21:32:56,219][    INFO] Iter: 300/522, LR: 0.0000023, Loss: 2.999
+[2026-04-28 21:33:32,141][    INFO] Iter: 400/522, LR: 0.0000023, Loss: 4.414
+[2026-04-28 21:34:08,013][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.49 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:34:08,244][    INFO] Iter: 500/522, LR: 0.0000022, Loss: 0.837
+[2026-04-28 21:34:36,472][    INFO] ==========================================================================================
+[2026-04-28 21:34:36,472][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:34:36,472][    INFO]    0.075,    1.570,    3.198
+[2026-04-28 21:34:36,472][    INFO] ==========================================================================================
+[2026-04-28 21:34:38,596][    INFO] ===========> Epoch: 59/100, s1: 0.075
+[2026-04-28 21:34:38,596][    INFO] ===========> Epoch: 59/100, MAE: 1.567, rmse: 3.188
+[2026-04-28 21:34:39,421][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.06 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:34:39,653][    INFO] Iter: 0/522, LR: 0.0000022, Loss: 3.861
+[2026-04-28 21:35:15,421][    INFO] Iter: 100/522, LR: 0.0000022, Loss: 5.173
+[2026-04-28 21:35:51,201][    INFO] Iter: 200/522, LR: 0.0000022, Loss: 0.371
+[2026-04-28 21:36:27,086][    INFO] Iter: 300/522, LR: 0.0000022, Loss: 2.998
+[2026-04-28 21:37:02,964][    INFO] Iter: 400/522, LR: 0.0000022, Loss: 4.717
+[2026-04-28 21:37:38,862][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 32.13 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:37:39,094][    INFO] Iter: 500/522, LR: 0.0000022, Loss: 0.838
+[2026-04-28 21:38:07,309][    INFO] ==========================================================================================
+[2026-04-28 21:38:07,309][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:38:07,309][    INFO]    0.077,    1.552,    3.168
+[2026-04-28 21:38:07,309][    INFO] ==========================================================================================
+[2026-04-28 21:38:09,132][    INFO] ===========> Epoch: 60/100, s1: 0.077
+[2026-04-28 21:38:09,132][    INFO] ===========> Epoch: 60/100, MAE: 1.552, rmse: 3.168
+[2026-04-28 21:38:09,926][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.35 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:38:10,160][    INFO] Iter: 0/522, LR: 0.0000022, Loss: 3.852
+[2026-04-28 21:38:45,907][    INFO] Iter: 100/522, LR: 0.0000022, Loss: 5.311
+[2026-04-28 21:39:21,757][    INFO] Iter: 200/522, LR: 0.0000022, Loss: 0.351
+[2026-04-28 21:39:57,642][    INFO] Iter: 300/522, LR: 0.0000022, Loss: 2.980
+[2026-04-28 21:40:33,551][    INFO] Iter: 400/522, LR: 0.0000022, Loss: 4.544
+[2026-04-28 21:41:09,451][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 22.19 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:41:09,682][    INFO] Iter: 500/522, LR: 0.0000021, Loss: 0.836
+[2026-04-28 21:41:37,866][    INFO] ==========================================================================================
+[2026-04-28 21:41:37,866][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:41:37,866][    INFO]    0.080,    1.537,    3.156
+[2026-04-28 21:41:37,866][    INFO] ==========================================================================================
+[2026-04-28 21:41:39,810][    INFO] ===========> Epoch: 61/100, s1: 0.080
+[2026-04-28 21:41:39,810][    INFO] ===========> Epoch: 61/100, MAE: 1.537, rmse: 3.156
+[2026-04-28 21:41:40,640][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.79 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:41:40,872][    INFO] Iter: 0/522, LR: 0.0000021, Loss: 3.821
+[2026-04-28 21:42:16,607][    INFO] Iter: 100/522, LR: 0.0000021, Loss: 5.168
+[2026-04-28 21:42:52,387][    INFO] Iter: 200/522, LR: 0.0000021, Loss: 0.373
+[2026-04-28 21:43:28,213][    INFO] Iter: 300/522, LR: 0.0000021, Loss: 2.965
+[2026-04-28 21:44:04,037][    INFO] Iter: 400/522, LR: 0.0000021, Loss: 4.523
+[2026-04-28 21:44:39,827][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.99 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:44:40,058][    INFO] Iter: 500/522, LR: 0.0000021, Loss: 0.822
+[2026-04-28 21:45:08,217][    INFO] ==========================================================================================
+[2026-04-28 21:45:08,217][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:45:08,217][    INFO]    0.080,    1.547,    3.177
+[2026-04-28 21:45:08,217][    INFO] ==========================================================================================
+[2026-04-28 21:45:10,242][    INFO] ===========> Epoch: 62/100, s1: 0.080
+[2026-04-28 21:45:10,242][    INFO] ===========> Epoch: 62/100, MAE: 1.537, rmse: 3.156
+[2026-04-28 21:45:11,129][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 20.03 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:45:11,362][    INFO] Iter: 0/522, LR: 0.0000021, Loss: 3.826
+[2026-04-28 21:45:47,082][    INFO] Iter: 100/522, LR: 0.0000021, Loss: 5.140
+[2026-04-28 21:46:22,964][    INFO] Iter: 200/522, LR: 0.0000021, Loss: 0.343
+[2026-04-28 21:46:58,901][    INFO] Iter: 300/522, LR: 0.0000021, Loss: 2.962
+[2026-04-28 21:47:34,883][    INFO] Iter: 400/522, LR: 0.0000021, Loss: 4.481
+[2026-04-28 21:48:10,832][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.38 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:48:11,064][    INFO] Iter: 500/522, LR: 0.0000020, Loss: 0.810
+[2026-04-28 21:48:39,227][    INFO] ==========================================================================================
+[2026-04-28 21:48:39,228][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:48:39,228][    INFO]    0.080,    1.526,    3.137
+[2026-04-28 21:48:39,228][    INFO] ==========================================================================================
+[2026-04-28 21:48:41,105][    INFO] ===========> Epoch: 63/100, s1: 0.080
+[2026-04-28 21:48:41,105][    INFO] ===========> Epoch: 63/100, MAE: 1.526, rmse: 3.137
+[2026-04-28 21:48:41,941][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.66 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:48:42,174][    INFO] Iter: 0/522, LR: 0.0000020, Loss: 3.785
+[2026-04-28 21:49:17,965][    INFO] Iter: 100/522, LR: 0.0000020, Loss: 5.692
+[2026-04-28 21:49:53,770][    INFO] Iter: 200/522, LR: 0.0000020, Loss: 0.318
+[2026-04-28 21:50:29,561][    INFO] Iter: 300/522, LR: 0.0000020, Loss: 3.061
+[2026-04-28 21:51:05,440][    INFO] Iter: 400/522, LR: 0.0000020, Loss: 4.411
+[2026-04-28 21:51:41,349][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.55 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:51:41,581][    INFO] Iter: 500/522, LR: 0.0000020, Loss: 0.837
+[2026-04-28 21:52:09,786][    INFO] ==========================================================================================
+[2026-04-28 21:52:09,786][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:52:09,786][    INFO]    0.080,    1.535,    3.150
+[2026-04-28 21:52:09,786][    INFO] ==========================================================================================
+[2026-04-28 21:52:11,740][    INFO] ===========> Epoch: 64/100, s1: 0.080
+[2026-04-28 21:52:11,740][    INFO] ===========> Epoch: 64/100, MAE: 1.526, rmse: 3.137
+[2026-04-28 21:52:12,527][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 19.41 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:52:12,762][    INFO] Iter: 0/522, LR: 0.0000020, Loss: 3.865
+[2026-04-28 21:52:48,572][    INFO] Iter: 100/522, LR: 0.0000020, Loss: 5.052
+[2026-04-28 21:53:24,437][    INFO] Iter: 200/522, LR: 0.0000020, Loss: 0.353
+[2026-04-28 21:54:00,355][    INFO] Iter: 300/522, LR: 0.0000020, Loss: 3.076
+[2026-04-28 21:54:36,294][    INFO] Iter: 400/522, LR: 0.0000020, Loss: 4.427
+[2026-04-28 21:55:12,120][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 29.25 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:55:12,351][    INFO] Iter: 500/522, LR: 0.0000019, Loss: 0.826
+[2026-04-28 21:55:40,492][    INFO] ==========================================================================================
+[2026-04-28 21:55:40,492][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:55:40,492][    INFO]    0.075,    1.619,    3.298
+[2026-04-28 21:55:40,492][    INFO] ==========================================================================================
+[2026-04-28 21:55:42,411][    INFO] ===========> Epoch: 65/100, s1: 0.080
+[2026-04-28 21:55:42,412][    INFO] ===========> Epoch: 65/100, MAE: 1.526, rmse: 3.137
+[2026-04-28 21:55:43,261][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.58 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:55:43,497][    INFO] Iter: 0/522, LR: 0.0000019, Loss: 3.852
+[2026-04-28 21:56:19,293][    INFO] Iter: 100/522, LR: 0.0000019, Loss: 5.207
+[2026-04-28 21:56:55,198][    INFO] Iter: 200/522, LR: 0.0000019, Loss: 0.361
+[2026-04-28 21:57:31,087][    INFO] Iter: 300/522, LR: 0.0000019, Loss: 2.961
+[2026-04-28 21:58:07,043][    INFO] Iter: 400/522, LR: 0.0000019, Loss: 4.237
+[2026-04-28 21:58:42,933][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.36 | GT Min: -0.53, Max: 25.16
+[2026-04-28 21:58:43,167][    INFO] Iter: 500/522, LR: 0.0000019, Loss: 0.817
+[2026-04-28 21:59:11,381][    INFO] ==========================================================================================
+[2026-04-28 21:59:11,381][    INFO]       s1,      MAE,     rmse
+[2026-04-28 21:59:11,381][    INFO]    0.078,    1.570,    3.200
+[2026-04-28 21:59:11,382][    INFO] ==========================================================================================
+[2026-04-28 21:59:13,299][    INFO] ===========> Epoch: 66/100, s1: 0.080
+[2026-04-28 21:59:13,299][    INFO] ===========> Epoch: 66/100, MAE: 1.526, rmse: 3.137
+[2026-04-28 21:59:14,101][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 19.46 | GT Min: -0.28, Max: 29.50
+[2026-04-28 21:59:14,334][    INFO] Iter: 0/522, LR: 0.0000019, Loss: 3.798
+[2026-04-28 21:59:50,118][    INFO] Iter: 100/522, LR: 0.0000019, Loss: 5.104
+[2026-04-28 22:00:25,928][    INFO] Iter: 200/522, LR: 0.0000019, Loss: 0.348
+[2026-04-28 22:01:01,806][    INFO] Iter: 300/522, LR: 0.0000019, Loss: 2.938
+[2026-04-28 22:01:37,728][    INFO] Iter: 400/522, LR: 0.0000019, Loss: 4.413
+[2026-04-28 22:02:13,583][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.25 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:02:13,816][    INFO] Iter: 500/522, LR: 0.0000018, Loss: 0.805
+[2026-04-28 22:02:41,997][    INFO] ==========================================================================================
+[2026-04-28 22:02:41,997][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:02:41,997][    INFO]    0.077,    1.562,    3.182
+[2026-04-28 22:02:41,997][    INFO] ==========================================================================================
+[2026-04-28 22:02:44,079][    INFO] ===========> Epoch: 67/100, s1: 0.080
+[2026-04-28 22:02:44,079][    INFO] ===========> Epoch: 67/100, MAE: 1.526, rmse: 3.137
+[2026-04-28 22:02:44,923][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 20.48 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:02:45,157][    INFO] Iter: 0/522, LR: 0.0000018, Loss: 3.789
+[2026-04-28 22:03:20,864][    INFO] Iter: 100/522, LR: 0.0000018, Loss: 5.319
+[2026-04-28 22:03:56,648][    INFO] Iter: 200/522, LR: 0.0000018, Loss: 0.332
+[2026-04-28 22:04:32,507][    INFO] Iter: 300/522, LR: 0.0000018, Loss: 3.016
+[2026-04-28 22:05:08,433][    INFO] Iter: 400/522, LR: 0.0000018, Loss: 4.239
+[2026-04-28 22:05:44,370][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.25 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:05:44,604][    INFO] Iter: 500/522, LR: 0.0000018, Loss: 0.804
+[2026-04-28 22:06:12,854][    INFO] ==========================================================================================
+[2026-04-28 22:06:12,855][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:06:12,855][    INFO]    0.080,    1.533,    3.119
+[2026-04-28 22:06:12,855][    INFO] ==========================================================================================
+[2026-04-28 22:06:14,822][    INFO] ===========> Epoch: 68/100, s1: 0.080
+[2026-04-28 22:06:14,822][    INFO] ===========> Epoch: 68/100, MAE: 1.526, rmse: 3.119
+[2026-04-28 22:06:15,724][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.18 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:06:15,968][    INFO] Iter: 0/522, LR: 0.0000018, Loss: 3.797
+[2026-04-28 22:06:51,775][    INFO] Iter: 100/522, LR: 0.0000018, Loss: 4.902
+[2026-04-28 22:07:27,670][    INFO] Iter: 200/522, LR: 0.0000018, Loss: 0.325
+[2026-04-28 22:08:03,582][    INFO] Iter: 300/522, LR: 0.0000018, Loss: 2.942
+[2026-04-28 22:08:39,507][    INFO] Iter: 400/522, LR: 0.0000018, Loss: 4.227
+[2026-04-28 22:09:15,399][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 28.48 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:09:15,630][    INFO] Iter: 500/522, LR: 0.0000017, Loss: 0.800
+[2026-04-28 22:09:43,874][    INFO] ==========================================================================================
+[2026-04-28 22:09:43,875][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:09:43,875][    INFO]    0.078,    1.554,    3.158
+[2026-04-28 22:09:43,875][    INFO] ==========================================================================================
+[2026-04-28 22:09:45,875][    INFO] ===========> Epoch: 69/100, s1: 0.080
+[2026-04-28 22:09:45,875][    INFO] ===========> Epoch: 69/100, MAE: 1.526, rmse: 3.119
+[2026-04-28 22:09:46,682][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 21.04 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:09:46,915][    INFO] Iter: 0/522, LR: 0.0000017, Loss: 3.770
+[2026-04-28 22:10:22,747][    INFO] Iter: 100/522, LR: 0.0000017, Loss: 5.006
+[2026-04-28 22:10:58,567][    INFO] Iter: 200/522, LR: 0.0000017, Loss: 0.322
+[2026-04-28 22:11:34,445][    INFO] Iter: 300/522, LR: 0.0000017, Loss: 2.929
+[2026-04-28 22:12:10,370][    INFO] Iter: 400/522, LR: 0.0000017, Loss: 4.043
+[2026-04-28 22:12:46,282][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.89 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:12:46,515][    INFO] Iter: 500/522, LR: 0.0000017, Loss: 0.790
+[2026-04-28 22:13:14,734][    INFO] ==========================================================================================
+[2026-04-28 22:13:14,734][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:13:14,734][    INFO]    0.076,    1.592,    3.229
+[2026-04-28 22:13:14,734][    INFO] ==========================================================================================
+[2026-04-28 22:13:16,781][    INFO] ===========> Epoch: 70/100, s1: 0.080
+[2026-04-28 22:13:16,781][    INFO] ===========> Epoch: 70/100, MAE: 1.526, rmse: 3.119
+[2026-04-28 22:13:17,620][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 16.13 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:13:17,855][    INFO] Iter: 0/522, LR: 0.0000017, Loss: 3.819
+[2026-04-28 22:13:53,605][    INFO] Iter: 100/522, LR: 0.0000017, Loss: 4.873
+[2026-04-28 22:14:29,439][    INFO] Iter: 200/522, LR: 0.0000017, Loss: 0.312
+[2026-04-28 22:15:05,313][    INFO] Iter: 300/522, LR: 0.0000017, Loss: 2.899
+[2026-04-28 22:15:41,239][    INFO] Iter: 400/522, LR: 0.0000017, Loss: 4.081
+[2026-04-28 22:16:17,203][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.30 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:16:17,436][    INFO] Iter: 500/522, LR: 0.0000016, Loss: 0.798
+[2026-04-28 22:16:45,690][    INFO] ==========================================================================================
+[2026-04-28 22:16:45,690][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:16:45,690][    INFO]    0.082,    1.526,    3.134
+[2026-04-28 22:16:45,690][    INFO] ==========================================================================================
+[2026-04-28 22:16:47,721][    INFO] ===========> Epoch: 71/100, s1: 0.082
+[2026-04-28 22:16:47,721][    INFO] ===========> Epoch: 71/100, MAE: 1.526, rmse: 3.119
+[2026-04-28 22:16:48,596][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.71 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:16:48,829][    INFO] Iter: 0/522, LR: 0.0000016, Loss: 3.745
+[2026-04-28 22:17:24,638][    INFO] Iter: 100/522, LR: 0.0000016, Loss: 4.902
+[2026-04-28 22:18:00,437][    INFO] Iter: 200/522, LR: 0.0000016, Loss: 0.323
+[2026-04-28 22:18:36,310][    INFO] Iter: 300/522, LR: 0.0000016, Loss: 3.089
+[2026-04-28 22:19:12,136][    INFO] Iter: 400/522, LR: 0.0000016, Loss: 4.073
+[2026-04-28 22:19:47,947][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 30.54 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:19:48,178][    INFO] Iter: 500/522, LR: 0.0000016, Loss: 0.818
+[2026-04-28 22:20:16,356][    INFO] ==========================================================================================
+[2026-04-28 22:20:16,356][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:20:16,357][    INFO]    0.084,    1.490,    3.051
+[2026-04-28 22:20:16,357][    INFO] ==========================================================================================
+[2026-04-28 22:20:18,344][    INFO] ===========> Epoch: 72/100, s1: 0.084
+[2026-04-28 22:20:18,344][    INFO] ===========> Epoch: 72/100, MAE: 1.490, rmse: 3.051
+[2026-04-28 22:20:19,182][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.44 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:20:19,415][    INFO] Iter: 0/522, LR: 0.0000016, Loss: 3.689
+[2026-04-28 22:20:55,158][    INFO] Iter: 100/522, LR: 0.0000016, Loss: 4.883
+[2026-04-28 22:21:31,004][    INFO] Iter: 200/522, LR: 0.0000016, Loss: 0.342
+[2026-04-28 22:22:06,882][    INFO] Iter: 300/522, LR: 0.0000016, Loss: 3.025
+[2026-04-28 22:22:42,733][    INFO] Iter: 400/522, LR: 0.0000016, Loss: 4.532
+[2026-04-28 22:23:18,494][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.48 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:23:18,725][    INFO] Iter: 500/522, LR: 0.0000015, Loss: 0.791
+[2026-04-28 22:23:46,997][    INFO] ==========================================================================================
+[2026-04-28 22:23:46,998][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:23:46,998][    INFO]    0.081,    1.505,    3.070
+[2026-04-28 22:23:46,998][    INFO] ==========================================================================================
+[2026-04-28 22:23:49,020][    INFO] ===========> Epoch: 73/100, s1: 0.084
+[2026-04-28 22:23:49,020][    INFO] ===========> Epoch: 73/100, MAE: 1.490, rmse: 3.051
+[2026-04-28 22:23:49,852][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.39 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:23:50,087][    INFO] Iter: 0/522, LR: 0.0000015, Loss: 3.660
+[2026-04-28 22:24:25,799][    INFO] Iter: 100/522, LR: 0.0000015, Loss: 4.826
+[2026-04-28 22:25:01,560][    INFO] Iter: 200/522, LR: 0.0000015, Loss: 0.310
+[2026-04-28 22:25:37,420][    INFO] Iter: 300/522, LR: 0.0000015, Loss: 2.980
+[2026-04-28 22:26:13,317][    INFO] Iter: 400/522, LR: 0.0000015, Loss: 4.331
+[2026-04-28 22:26:49,110][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.41 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:26:49,342][    INFO] Iter: 500/522, LR: 0.0000015, Loss: 0.783
+[2026-04-28 22:27:17,533][    INFO] ==========================================================================================
+[2026-04-28 22:27:17,533][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:27:17,533][    INFO]    0.079,    1.528,    3.110
+[2026-04-28 22:27:17,533][    INFO] ==========================================================================================
+[2026-04-28 22:27:19,419][    INFO] ===========> Epoch: 74/100, s1: 0.084
+[2026-04-28 22:27:19,419][    INFO] ===========> Epoch: 74/100, MAE: 1.490, rmse: 3.051
+[2026-04-28 22:27:20,234][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.44 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:27:20,466][    INFO] Iter: 0/522, LR: 0.0000015, Loss: 3.709
+[2026-04-28 22:27:56,134][    INFO] Iter: 100/522, LR: 0.0000015, Loss: 4.823
+[2026-04-28 22:28:31,952][    INFO] Iter: 200/522, LR: 0.0000015, Loss: 0.313
+[2026-04-28 22:29:07,797][    INFO] Iter: 300/522, LR: 0.0000015, Loss: 2.923
+[2026-04-28 22:29:43,688][    INFO] Iter: 400/522, LR: 0.0000014, Loss: 4.177
+[2026-04-28 22:30:19,522][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 29.80 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:30:19,752][    INFO] Iter: 500/522, LR: 0.0000014, Loss: 0.806
+[2026-04-28 22:30:47,871][    INFO] ==========================================================================================
+[2026-04-28 22:30:47,871][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:30:47,871][    INFO]    0.082,    1.501,    3.060
+[2026-04-28 22:30:47,871][    INFO] ==========================================================================================
+[2026-04-28 22:30:49,840][    INFO] ===========> Epoch: 75/100, s1: 0.084
+[2026-04-28 22:30:49,840][    INFO] ===========> Epoch: 75/100, MAE: 1.490, rmse: 3.051
+[2026-04-28 22:30:50,640][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 24.48 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:30:50,874][    INFO] Iter: 0/522, LR: 0.0000014, Loss: 3.660
+[2026-04-28 22:31:26,571][    INFO] Iter: 100/522, LR: 0.0000014, Loss: 4.747
+[2026-04-28 22:32:02,399][    INFO] Iter: 200/522, LR: 0.0000014, Loss: 0.304
+[2026-04-28 22:32:38,137][    INFO] Iter: 300/522, LR: 0.0000014, Loss: 2.970
+[2026-04-28 22:33:13,931][    INFO] Iter: 400/522, LR: 0.0000014, Loss: 3.920
+[2026-04-28 22:33:49,698][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.79 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:33:49,929][    INFO] Iter: 500/522, LR: 0.0000014, Loss: 0.778
+[2026-04-28 22:34:18,079][    INFO] ==========================================================================================
+[2026-04-28 22:34:18,079][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:34:18,080][    INFO]    0.082,    1.491,    3.041
+[2026-04-28 22:34:18,080][    INFO] ==========================================================================================
+[2026-04-28 22:34:20,073][    INFO] ===========> Epoch: 76/100, s1: 0.084
+[2026-04-28 22:34:20,073][    INFO] ===========> Epoch: 76/100, MAE: 1.490, rmse: 3.041
+[2026-04-28 22:34:20,905][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 23.60 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:34:21,138][    INFO] Iter: 0/522, LR: 0.0000014, Loss: 3.654
+[2026-04-28 22:34:56,870][    INFO] Iter: 100/522, LR: 0.0000014, Loss: 4.743
+[2026-04-28 22:35:32,635][    INFO] Iter: 200/522, LR: 0.0000014, Loss: 0.299
+[2026-04-28 22:36:08,370][    INFO] Iter: 300/522, LR: 0.0000014, Loss: 2.950
+[2026-04-28 22:36:44,166][    INFO] Iter: 400/522, LR: 0.0000013, Loss: 3.946
+[2026-04-28 22:37:20,047][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.76 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:37:20,278][    INFO] Iter: 500/522, LR: 0.0000013, Loss: 0.778
+[2026-04-28 22:37:48,358][    INFO] ==========================================================================================
+[2026-04-28 22:37:48,359][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:37:48,359][    INFO]    0.082,    1.480,    3.029
+[2026-04-28 22:37:48,359][    INFO] ==========================================================================================
+[2026-04-28 22:37:50,391][    INFO] ===========> Epoch: 77/100, s1: 0.084
+[2026-04-28 22:37:50,391][    INFO] ===========> Epoch: 77/100, MAE: 1.480, rmse: 3.029
+[2026-04-28 22:37:51,219][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.85 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:37:51,452][    INFO] Iter: 0/522, LR: 0.0000013, Loss: 3.658
+[2026-04-28 22:38:27,134][    INFO] Iter: 100/522, LR: 0.0000013, Loss: 4.711
+[2026-04-28 22:39:02,871][    INFO] Iter: 200/522, LR: 0.0000013, Loss: 0.326
+[2026-04-28 22:39:38,737][    INFO] Iter: 300/522, LR: 0.0000013, Loss: 2.905
+[2026-04-28 22:40:14,637][    INFO] Iter: 400/522, LR: 0.0000013, Loss: 4.374
+[2026-04-28 22:40:50,436][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.65 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:40:50,670][    INFO] Iter: 500/522, LR: 0.0000013, Loss: 0.788
+[2026-04-28 22:41:18,753][    INFO] ==========================================================================================
+[2026-04-28 22:41:18,753][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:41:18,753][    INFO]    0.082,    1.501,    3.082
+[2026-04-28 22:41:18,753][    INFO] ==========================================================================================
+[2026-04-28 22:41:20,736][    INFO] ===========> Epoch: 78/100, s1: 0.084
+[2026-04-28 22:41:20,736][    INFO] ===========> Epoch: 78/100, MAE: 1.480, rmse: 3.029
+[2026-04-28 22:41:21,610][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.55 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:41:21,846][    INFO] Iter: 0/522, LR: 0.0000013, Loss: 3.657
+[2026-04-28 22:41:57,491][    INFO] Iter: 100/522, LR: 0.0000013, Loss: 4.826
+[2026-04-28 22:42:33,235][    INFO] Iter: 200/522, LR: 0.0000013, Loss: 0.308
+[2026-04-28 22:43:09,001][    INFO] Iter: 300/522, LR: 0.0000012, Loss: 2.888
+[2026-04-28 22:43:44,880][    INFO] Iter: 400/522, LR: 0.0000012, Loss: 4.630
+[2026-04-28 22:44:20,650][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.75 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:44:20,881][    INFO] Iter: 500/522, LR: 0.0000012, Loss: 0.780
+[2026-04-28 22:44:48,979][    INFO] ==========================================================================================
+[2026-04-28 22:44:48,979][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:44:48,979][    INFO]    0.081,    1.515,    3.116
+[2026-04-28 22:44:48,979][    INFO] ==========================================================================================
+[2026-04-28 22:44:51,001][    INFO] ===========> Epoch: 79/100, s1: 0.084
+[2026-04-28 22:44:51,001][    INFO] ===========> Epoch: 79/100, MAE: 1.480, rmse: 3.029
+[2026-04-28 22:44:51,897][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.95 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:44:52,129][    INFO] Iter: 0/522, LR: 0.0000012, Loss: 3.642
+[2026-04-28 22:45:27,815][    INFO] Iter: 100/522, LR: 0.0000012, Loss: 4.734
+[2026-04-28 22:46:03,526][    INFO] Iter: 200/522, LR: 0.0000012, Loss: 0.309
+[2026-04-28 22:46:39,288][    INFO] Iter: 300/522, LR: 0.0000012, Loss: 2.885
+[2026-04-28 22:47:15,168][    INFO] Iter: 400/522, LR: 0.0000012, Loss: 3.884
+[2026-04-28 22:47:50,954][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.81 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:47:51,185][    INFO] Iter: 500/522, LR: 0.0000012, Loss: 0.778
+[2026-04-28 22:48:19,281][    INFO] ==========================================================================================
+[2026-04-28 22:48:19,281][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:48:19,281][    INFO]    0.087,    1.475,    3.058
+[2026-04-28 22:48:19,281][    INFO] ==========================================================================================
+[2026-04-28 22:48:21,253][    INFO] ===========> Epoch: 80/100, s1: 0.087
+[2026-04-28 22:48:21,253][    INFO] ===========> Epoch: 80/100, MAE: 1.475, rmse: 3.029
+[2026-04-28 22:48:22,085][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 17.99 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:48:22,318][    INFO] Iter: 0/522, LR: 0.0000012, Loss: 3.630
+[2026-04-28 22:48:57,994][    INFO] Iter: 100/522, LR: 0.0000012, Loss: 4.722
+[2026-04-28 22:49:33,771][    INFO] Iter: 200/522, LR: 0.0000012, Loss: 0.314
+[2026-04-28 22:50:09,500][    INFO] Iter: 300/522, LR: 0.0000011, Loss: 2.954
+[2026-04-28 22:50:45,386][    INFO] Iter: 400/522, LR: 0.0000011, Loss: 3.873
+[2026-04-28 22:51:21,153][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.08 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:51:21,384][    INFO] Iter: 500/522, LR: 0.0000011, Loss: 0.777
+[2026-04-28 22:51:49,487][    INFO] ==========================================================================================
+[2026-04-28 22:51:49,487][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:51:49,487][    INFO]    0.085,    1.490,    3.069
+[2026-04-28 22:51:49,487][    INFO] ==========================================================================================
+[2026-04-28 22:51:51,437][    INFO] ===========> Epoch: 81/100, s1: 0.087
+[2026-04-28 22:51:51,438][    INFO] ===========> Epoch: 81/100, MAE: 1.475, rmse: 3.029
+[2026-04-28 22:51:52,242][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.24 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:51:52,476][    INFO] Iter: 0/522, LR: 0.0000011, Loss: 3.610
+[2026-04-28 22:52:28,143][    INFO] Iter: 100/522, LR: 0.0000011, Loss: 4.679
+[2026-04-28 22:53:03,988][    INFO] Iter: 200/522, LR: 0.0000011, Loss: 0.299
+[2026-04-28 22:53:39,722][    INFO] Iter: 300/522, LR: 0.0000011, Loss: 2.951
+[2026-04-28 22:54:15,513][    INFO] Iter: 400/522, LR: 0.0000011, Loss: 3.838
+[2026-04-28 22:54:51,403][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.21 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:54:51,633][    INFO] Iter: 500/522, LR: 0.0000011, Loss: 0.762
+[2026-04-28 22:55:19,820][    INFO] ==========================================================================================
+[2026-04-28 22:55:19,820][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:55:19,820][    INFO]    0.084,    1.482,    3.057
+[2026-04-28 22:55:19,821][    INFO] ==========================================================================================
+[2026-04-28 22:55:21,857][    INFO] ===========> Epoch: 82/100, s1: 0.087
+[2026-04-28 22:55:21,858][    INFO] ===========> Epoch: 82/100, MAE: 1.475, rmse: 3.029
+[2026-04-28 22:55:22,711][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.95 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:55:22,945][    INFO] Iter: 0/522, LR: 0.0000011, Loss: 3.591
+[2026-04-28 22:55:58,682][    INFO] Iter: 100/522, LR: 0.0000011, Loss: 4.679
+[2026-04-28 22:56:34,524][    INFO] Iter: 200/522, LR: 0.0000010, Loss: 0.295
+[2026-04-28 22:57:10,347][    INFO] Iter: 300/522, LR: 0.0000010, Loss: 2.965
+[2026-04-28 22:57:46,278][    INFO] Iter: 400/522, LR: 0.0000010, Loss: 4.084
+[2026-04-28 22:58:22,095][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.28 | GT Min: -0.53, Max: 25.16
+[2026-04-28 22:58:22,328][    INFO] Iter: 500/522, LR: 0.0000010, Loss: 0.763
+[2026-04-28 22:58:50,487][    INFO] ==========================================================================================
+[2026-04-28 22:58:50,487][    INFO]       s1,      MAE,     rmse
+[2026-04-28 22:58:50,487][    INFO]    0.087,    1.461,    2.996
+[2026-04-28 22:58:50,487][    INFO] ==========================================================================================
+[2026-04-28 22:58:52,489][    INFO] ===========> Epoch: 83/100, s1: 0.087
+[2026-04-28 22:58:52,489][    INFO] ===========> Epoch: 83/100, MAE: 1.461, rmse: 2.996
+[2026-04-28 22:58:53,319][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.41 | GT Min: -0.28, Max: 29.50
+[2026-04-28 22:58:53,554][    INFO] Iter: 0/522, LR: 0.0000010, Loss: 3.607
+[2026-04-28 22:59:29,293][    INFO] Iter: 100/522, LR: 0.0000010, Loss: 4.681
+[2026-04-28 23:00:05,128][    INFO] Iter: 200/522, LR: 0.0000010, Loss: 0.319
+[2026-04-28 23:00:40,963][    INFO] Iter: 300/522, LR: 0.0000010, Loss: 2.926
+[2026-04-28 23:01:16,793][    INFO] Iter: 400/522, LR: 0.0000010, Loss: 3.795
+[2026-04-28 23:01:52,592][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 21.87 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:01:52,823][    INFO] Iter: 500/522, LR: 0.0000010, Loss: 0.772
+[2026-04-28 23:02:20,884][    INFO] ==========================================================================================
+[2026-04-28 23:02:20,884][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:02:20,884][    INFO]    0.083,    1.477,    3.012
+[2026-04-28 23:02:20,884][    INFO] ==========================================================================================
+[2026-04-28 23:02:22,870][    INFO] ===========> Epoch: 84/100, s1: 0.087
+[2026-04-28 23:02:22,871][    INFO] ===========> Epoch: 84/100, MAE: 1.461, rmse: 2.996
+[2026-04-28 23:02:23,714][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.83 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:02:23,947][    INFO] Iter: 0/522, LR: 0.0000010, Loss: 3.598
+[2026-04-28 23:02:59,612][    INFO] Iter: 100/522, LR: 0.0000010, Loss: 4.627
+[2026-04-28 23:03:35,357][    INFO] Iter: 200/522, LR: 0.0000009, Loss: 0.292
+[2026-04-28 23:04:11,151][    INFO] Iter: 300/522, LR: 0.0000009, Loss: 2.898
+[2026-04-28 23:04:47,028][    INFO] Iter: 400/522, LR: 0.0000009, Loss: 3.618
+[2026-04-28 23:05:22,908][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.74 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:05:23,139][    INFO] Iter: 500/522, LR: 0.0000009, Loss: 0.772
+[2026-04-28 23:05:51,295][    INFO] ==========================================================================================
+[2026-04-28 23:05:51,296][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:05:51,296][    INFO]    0.084,    1.462,    2.996
+[2026-04-28 23:05:51,296][    INFO] ==========================================================================================
+[2026-04-28 23:05:53,247][    INFO] ===========> Epoch: 85/100, s1: 0.087
+[2026-04-28 23:05:53,247][    INFO] ===========> Epoch: 85/100, MAE: 1.461, rmse: 2.996
+[2026-04-28 23:05:54,167][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 23.08 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:05:54,400][    INFO] Iter: 0/522, LR: 0.0000009, Loss: 3.581
+[2026-04-28 23:06:30,092][    INFO] Iter: 100/522, LR: 0.0000009, Loss: 4.662
+[2026-04-28 23:07:05,897][    INFO] Iter: 200/522, LR: 0.0000009, Loss: 0.310
+[2026-04-28 23:07:41,678][    INFO] Iter: 300/522, LR: 0.0000009, Loss: 2.921
+[2026-04-28 23:08:17,588][    INFO] Iter: 400/522, LR: 0.0000009, Loss: 3.760
+[2026-04-28 23:08:53,417][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.20 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:08:53,649][    INFO] Iter: 500/522, LR: 0.0000009, Loss: 0.756
+[2026-04-28 23:09:21,853][    INFO] ==========================================================================================
+[2026-04-28 23:09:21,853][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:09:21,853][    INFO]    0.088,    1.454,    2.990
+[2026-04-28 23:09:21,853][    INFO] ==========================================================================================
+[2026-04-28 23:09:23,860][    INFO] ===========> Epoch: 86/100, s1: 0.088
+[2026-04-28 23:09:23,860][    INFO] ===========> Epoch: 86/100, MAE: 1.454, rmse: 2.990
+[2026-04-28 23:09:24,695][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.55 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:09:24,929][    INFO] Iter: 0/522, LR: 0.0000009, Loss: 3.579
+[2026-04-28 23:10:00,630][    INFO] Iter: 100/522, LR: 0.0000008, Loss: 4.654
+[2026-04-28 23:10:36,492][    INFO] Iter: 200/522, LR: 0.0000008, Loss: 0.297
+[2026-04-28 23:11:12,417][    INFO] Iter: 300/522, LR: 0.0000008, Loss: 2.912
+[2026-04-28 23:11:48,269][    INFO] Iter: 400/522, LR: 0.0000008, Loss: 4.054
+[2026-04-28 23:12:24,081][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.72 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:12:24,312][    INFO] Iter: 500/522, LR: 0.0000008, Loss: 0.755
+[2026-04-28 23:12:52,443][    INFO] ==========================================================================================
+[2026-04-28 23:12:52,444][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:12:52,444][    INFO]    0.088,    1.463,    3.024
+[2026-04-28 23:12:52,444][    INFO] ==========================================================================================
+[2026-04-28 23:12:54,458][    INFO] ===========> Epoch: 87/100, s1: 0.088
+[2026-04-28 23:12:54,458][    INFO] ===========> Epoch: 87/100, MAE: 1.454, rmse: 2.990
+[2026-04-28 23:12:55,258][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 18.99 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:12:55,491][    INFO] Iter: 0/522, LR: 0.0000008, Loss: 3.563
+[2026-04-28 23:13:31,223][    INFO] Iter: 100/522, LR: 0.0000008, Loss: 4.618
+[2026-04-28 23:14:07,010][    INFO] Iter: 200/522, LR: 0.0000008, Loss: 0.299
+[2026-04-28 23:14:42,816][    INFO] Iter: 300/522, LR: 0.0000008, Loss: 2.923
+[2026-04-28 23:15:18,673][    INFO] Iter: 400/522, LR: 0.0000008, Loss: 3.590
+[2026-04-28 23:15:54,533][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.17 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:15:54,764][    INFO] Iter: 500/522, LR: 0.0000007, Loss: 0.756
+[2026-04-28 23:16:22,865][    INFO] ==========================================================================================
+[2026-04-28 23:16:22,865][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:16:22,865][    INFO]    0.090,    1.465,    3.028
+[2026-04-28 23:16:22,865][    INFO] ==========================================================================================
+[2026-04-28 23:16:24,800][    INFO] ===========> Epoch: 88/100, s1: 0.090
+[2026-04-28 23:16:24,800][    INFO] ===========> Epoch: 88/100, MAE: 1.454, rmse: 2.990
+[2026-04-28 23:16:25,589][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 19.34 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:16:25,822][    INFO] Iter: 0/522, LR: 0.0000007, Loss: 3.565
+[2026-04-28 23:17:01,594][    INFO] Iter: 100/522, LR: 0.0000007, Loss: 4.710
+[2026-04-28 23:17:37,417][    INFO] Iter: 200/522, LR: 0.0000007, Loss: 0.294
+[2026-04-28 23:18:13,296][    INFO] Iter: 300/522, LR: 0.0000007, Loss: 2.914
+[2026-04-28 23:18:49,221][    INFO] Iter: 400/522, LR: 0.0000007, Loss: 3.621
+[2026-04-28 23:19:25,026][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.58 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:19:25,257][    INFO] Iter: 500/522, LR: 0.0000007, Loss: 0.745
+[2026-04-28 23:19:53,456][    INFO] ==========================================================================================
+[2026-04-28 23:19:53,456][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:19:53,456][    INFO]    0.091,    1.441,    2.962
+[2026-04-28 23:19:53,456][    INFO] ==========================================================================================
+[2026-04-28 23:19:55,353][    INFO] ===========> Epoch: 89/100, s1: 0.091
+[2026-04-28 23:19:55,353][    INFO] ===========> Epoch: 89/100, MAE: 1.441, rmse: 2.962
+[2026-04-28 23:19:56,196][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 23.03 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:19:56,428][    INFO] Iter: 0/522, LR: 0.0000007, Loss: 3.574
+[2026-04-28 23:20:32,118][    INFO] Iter: 100/522, LR: 0.0000007, Loss: 4.618
+[2026-04-28 23:21:07,895][    INFO] Iter: 200/522, LR: 0.0000007, Loss: 0.294
+[2026-04-28 23:21:43,685][    INFO] Iter: 300/522, LR: 0.0000007, Loss: 2.896
+[2026-04-28 23:22:19,557][    INFO] Iter: 400/522, LR: 0.0000006, Loss: 3.485
+[2026-04-28 23:22:55,462][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.69 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:22:55,695][    INFO] Iter: 500/522, LR: 0.0000006, Loss: 0.756
+[2026-04-28 23:23:23,822][    INFO] ==========================================================================================
+[2026-04-28 23:23:23,822][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:23:23,822][    INFO]    0.092,    1.439,    2.962
+[2026-04-28 23:23:23,822][    INFO] ==========================================================================================
+[2026-04-28 23:23:25,873][    INFO] ===========> Epoch: 90/100, s1: 0.092
+[2026-04-28 23:23:25,873][    INFO] ===========> Epoch: 90/100, MAE: 1.439, rmse: 2.962
+[2026-04-28 23:23:26,754][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 19.35 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:23:26,987][    INFO] Iter: 0/522, LR: 0.0000006, Loss: 3.567
+[2026-04-28 23:24:02,797][    INFO] Iter: 100/522, LR: 0.0000006, Loss: 4.591
+[2026-04-28 23:24:38,653][    INFO] Iter: 200/522, LR: 0.0000006, Loss: 0.292
+[2026-04-28 23:25:14,506][    INFO] Iter: 300/522, LR: 0.0000006, Loss: 2.879
+[2026-04-28 23:25:50,406][    INFO] Iter: 400/522, LR: 0.0000006, Loss: 3.498
+[2026-04-28 23:26:26,345][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.32 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:26:26,578][    INFO] Iter: 500/522, LR: 0.0000006, Loss: 0.754
+[2026-04-28 23:26:54,763][    INFO] ==========================================================================================
+[2026-04-28 23:26:54,764][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:26:54,764][    INFO]    0.092,    1.432,    2.950
+[2026-04-28 23:26:54,764][    INFO] ==========================================================================================
+[2026-04-28 23:26:56,751][    INFO] ===========> Epoch: 91/100, s1: 0.092
+[2026-04-28 23:26:56,751][    INFO] ===========> Epoch: 91/100, MAE: 1.432, rmse: 2.950
+[2026-04-28 23:26:57,577][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 23.00 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:26:57,808][    INFO] Iter: 0/522, LR: 0.0000006, Loss: 3.556
+[2026-04-28 23:27:33,561][    INFO] Iter: 100/522, LR: 0.0000006, Loss: 4.578
+[2026-04-28 23:28:09,381][    INFO] Iter: 200/522, LR: 0.0000006, Loss: 0.293
+[2026-04-28 23:28:45,203][    INFO] Iter: 300/522, LR: 0.0000005, Loss: 2.881
+[2026-04-28 23:29:21,036][    INFO] Iter: 400/522, LR: 0.0000005, Loss: 3.487
+[2026-04-28 23:29:56,880][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.01 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:29:57,111][    INFO] Iter: 500/522, LR: 0.0000005, Loss: 0.761
+[2026-04-28 23:30:25,284][    INFO] ==========================================================================================
+[2026-04-28 23:30:25,284][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:30:25,284][    INFO]    0.091,    1.432,    2.954
+[2026-04-28 23:30:25,284][    INFO] ==========================================================================================
+[2026-04-28 23:30:27,240][    INFO] ===========> Epoch: 92/100, s1: 0.092
+[2026-04-28 23:30:27,240][    INFO] ===========> Epoch: 92/100, MAE: 1.432, rmse: 2.950
+[2026-04-28 23:30:28,086][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 20.18 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:30:28,320][    INFO] Iter: 0/522, LR: 0.0000005, Loss: 3.535
+[2026-04-28 23:31:04,172][    INFO] Iter: 100/522, LR: 0.0000005, Loss: 4.587
+ [2026-04-28 23:31:40,041][    INFO] Iter: 200/522, LR: 0.0000005, Loss: 0.287
+[2026-04-28 23:32:15,884][    INFO] Iter: 300/522, LR: 0.0000005, Loss: 2.887
+[2026-04-28 23:32:51,816][    INFO] Iter: 400/522, LR: 0.0000005, Loss: 3.526
+[2026-04-28 23:33:27,641][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.65 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:33:27,874][    INFO] Iter: 500/522, LR: 0.0000005, Loss: 0.761
+[2026-04-28 23:33:55,968][    INFO] ==========================================================================================
+[2026-04-28 23:33:55,968][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:33:55,968][    INFO]    0.093,    1.436,    2.975
+[2026-04-28 23:33:55,968][    INFO] ==========================================================================================
+[2026-04-28 23:33:58,008][    INFO] ===========> Epoch: 93/100, s1: 0.093
+[2026-04-28 23:33:58,008][    INFO] ===========> Epoch: 93/100, MAE: 1.432, rmse: 2.950
+[2026-04-28 23:33:58,821][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 20.59 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:33:59,055][    INFO] Iter: 0/522, LR: 0.0000005, Loss: 3.522
+[2026-04-28 23:34:34,715][    INFO] Iter: 100/522, LR: 0.0000004, Loss: 4.595
+[2026-04-28 23:35:10,462][    INFO] Iter: 200/522, LR: 0.0000004, Loss: 0.285
+[2026-04-28 23:35:46,335][    INFO] Iter: 300/522, LR: 0.0000004, Loss: 2.962
+[2026-04-28 23:36:22,202][    INFO] Iter: 400/522, LR: 0.0000004, Loss: 3.626
+[2026-04-28 23:36:58,098][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.74 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:36:58,330][    INFO] Iter: 500/522, LR: 0.0000004, Loss: 0.763
+[2026-04-28 23:37:26,477][    INFO] ==========================================================================================
+[2026-04-28 23:37:26,477][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:37:26,477][    INFO]    0.094,    1.433,    2.968
+[2026-04-28 23:37:26,477][    INFO] ==========================================================================================
+[2026-04-28 23:37:28,477][    INFO] ===========> Epoch: 94/100, s1: 0.094
+[2026-04-28 23:37:28,478][    INFO] ===========> Epoch: 94/100, MAE: 1.432, rmse: 2.950
+[2026-04-28 23:37:29,292][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.72 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:37:29,524][    INFO] Iter: 0/522, LR: 0.0000004, Loss: 3.551
+[2026-04-28 23:38:05,211][    INFO] Iter: 100/522, LR: 0.0000004, Loss: 4.589
+[2026-04-28 23:38:41,082][    INFO] Iter: 200/522, LR: 0.0000004, Loss: 0.311
+[2026-04-28 23:39:16,993][    INFO] Iter: 300/522, LR: 0.0000004, Loss: 2.899
+[2026-04-28 23:39:52,858][    INFO] Iter: 400/522, LR: 0.0000004, Loss: 3.450
+[2026-04-28 23:40:28,667][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 24.63 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:40:28,899][    INFO] Iter: 500/522, LR: 0.0000003, Loss: 0.752
+[2026-04-28 23:40:57,053][    INFO] ==========================================================================================
+[2026-04-28 23:40:57,053][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:40:57,054][    INFO]    0.096,    1.427,    2.964
+[2026-04-28 23:40:57,054][    INFO] ==========================================================================================
+[2026-04-28 23:40:59,003][    INFO] ===========> Epoch: 95/100, s1: 0.096
+[2026-04-28 23:40:59,003][    INFO] ===========> Epoch: 95/100, MAE: 1.427, rmse: 2.950
+[2026-04-28 23:40:59,864][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.97 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:41:00,097][    INFO] Iter: 0/522, LR: 0.0000003, Loss: 3.544
+[2026-04-28 23:41:35,852][    INFO] Iter: 100/522, LR: 0.0000003, Loss: 4.601
+[2026-04-28 23:42:11,714][    INFO] Iter: 200/522, LR: 0.0000003, Loss: 0.283
+[2026-04-28 23:42:47,591][    INFO] Iter: 300/522, LR: 0.0000003, Loss: 2.950
+[2026-04-28 23:43:23,445][    INFO] Iter: 400/522, LR: 0.0000003, Loss: 3.625
+[2026-04-28 23:43:59,232][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.13 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:43:59,464][    INFO] Iter: 500/522, LR: 0.0000003, Loss: 0.755
+[2026-04-28 23:44:27,593][    INFO] ==========================================================================================
+[2026-04-28 23:44:27,594][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:44:27,594][    INFO]    0.099,    1.410,    2.924
+[2026-04-28 23:44:27,594][    INFO] ==========================================================================================
+[2026-04-28 23:44:29,576][    INFO] ===========> Epoch: 96/100, s1: 0.099
+[2026-04-28 23:44:29,576][    INFO] ===========> Epoch: 96/100, MAE: 1.410, rmse: 2.924
+[2026-04-28 23:44:30,417][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 20.82 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:44:30,650][    INFO] Iter: 0/522, LR: 0.0000003, Loss: 3.526
+[2026-04-28 23:45:06,333][    INFO] Iter: 100/522, LR: 0.0000003, Loss: 4.661
+[2026-04-28 23:45:42,149][    INFO] Iter: 200/522, LR: 0.0000003, Loss: 0.283
+[2026-04-28 23:46:17,964][    INFO] Iter: 300/522, LR: 0.0000002, Loss: 2.921
+[2026-04-28 23:46:53,857][    INFO] Iter: 400/522, LR: 0.0000002, Loss: 3.744
+[2026-04-28 23:47:29,663][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 26.93 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:47:29,895][    INFO] Iter: 500/522, LR: 0.0000002, Loss: 0.758
+[2026-04-28 23:47:58,049][    INFO] ==========================================================================================
+[2026-04-28 23:47:58,049][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:47:58,049][    INFO]    0.100,    1.391,    2.874
+[2026-04-28 23:47:58,049][    INFO] ==========================================================================================
+[2026-04-28 23:48:00,057][    INFO] ===========> Epoch: 97/100, s1: 0.100
+[2026-04-28 23:48:00,058][    INFO] ===========> Epoch: 97/100, MAE: 1.391, rmse: 2.874
+[2026-04-28 23:48:00,869][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 22.27 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:48:01,103][    INFO] Iter: 0/522, LR: 0.0000002, Loss: 3.515
+[2026-04-28 23:48:36,765][    INFO] Iter: 100/522, LR: 0.0000002, Loss: 4.710
+[2026-04-28 23:49:12,582][    INFO] Iter: 200/522, LR: 0.0000002, Loss: 0.279
+[2026-04-28 23:49:48,425][    INFO] Iter: 300/522, LR: 0.0000002, Loss: 2.968
+[2026-04-28 23:50:24,277][    INFO] Iter: 400/522, LR: 0.0000002, Loss: 3.859
+[2026-04-28 23:51:00,086][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 25.33 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:51:00,318][    INFO] Iter: 500/522, LR: 0.0000002, Loss: 0.764
+[2026-04-28 23:51:28,479][    INFO] ==========================================================================================
+[2026-04-28 23:51:28,479][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:51:28,479][    INFO]    0.102,    1.379,    2.847
+[2026-04-28 23:51:28,479][    INFO] ==========================================================================================
+[2026-04-28 23:51:30,568][    INFO] ===========> Epoch: 98/100, s1: 0.102
+[2026-04-28 23:51:30,568][    INFO] ===========> Epoch: 98/100, MAE: 1.379, rmse: 2.847
+[2026-04-28 23:51:31,431][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 23.38 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:51:31,665][    INFO] Iter: 0/522, LR: 0.0000001, Loss: 3.487
+[2026-04-28 23:52:07,371][    INFO] Iter: 100/522, LR: 0.0000001, Loss: 4.803
+[2026-04-28 23:52:43,113][    INFO] Iter: 200/522, LR: 0.0000001, Loss: 0.285
+[2026-04-28 23:53:18,935][    INFO] Iter: 300/522, LR: 0.0000001, Loss: 2.937
+[2026-04-28 23:53:54,793][    INFO] Iter: 400/522, LR: 0.0000001, Loss: 3.957
+[2026-04-28 23:54:30,675][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 27.18 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:54:30,906][    INFO] Iter: 500/522, LR: 0.0000001, Loss: 0.772
+[2026-04-28 23:54:59,030][    INFO] ==========================================================================================
+[2026-04-28 23:54:59,030][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:54:59,030][    INFO]    0.105,    1.371,    2.828
+[2026-04-28 23:54:59,030][    INFO] ==========================================================================================
+[2026-04-28 23:55:01,066][    INFO] ===========> Epoch: 99/100, s1: 0.105
+[2026-04-28 23:55:01,066][    INFO] ===========> Epoch: 99/100, MAE: 1.371, rmse: 2.828
+[2026-04-28 23:55:01,904][    INFO] DEBUG Iter 0 | Pred Min: 0.00, Max: 27.35 | GT Min: -0.28, Max: 29.50
+[2026-04-28 23:55:02,139][    INFO] Iter: 0/522, LR: 0.0000001, Loss: 3.532
+[2026-04-28 23:55:37,793][    INFO] Iter: 100/522, LR: 0.0000001, Loss: 4.812
+[2026-04-28 23:56:13,546][    INFO] Iter: 200/522, LR: 0.0000001, Loss: 0.275
+[2026-04-28 23:56:49,324][    INFO] Iter: 300/522, LR: 0.0000000, Loss: 2.924
+[2026-04-28 23:57:25,157][    INFO] Iter: 400/522, LR: 0.0000000, Loss: 3.502
+[2026-04-28 23:58:00,938][    INFO] DEBUG Iter 500 | Pred Min: 0.00, Max: 23.82 | GT Min: -0.53, Max: 25.16
+[2026-04-28 23:58:01,170][    INFO] Iter: 500/522, LR: 0.0000000, Loss: 0.763
+[2026-04-28 23:58:29,240][    INFO] ==========================================================================================
+[2026-04-28 23:58:29,241][    INFO]       s1,      MAE,     rmse
+[2026-04-28 23:58:29,241][    INFO]    0.105,    1.376,    2.850
+[2026-04-28 23:58:29,241][    INFO] ==========================================================================================
+[rank0]:[W428 23:58:31.112193393 ProcessGroupNCCL.cpp:1553] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info
+, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(/home/dev/.virtualenvs/mafenet_env) dev@volume:~/MAFENet$ tmux capture-pane -S - -p > log_recuperato.txt
+

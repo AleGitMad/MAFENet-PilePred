@@ -12,6 +12,8 @@ import logging
 
 from torch import Tensor
 from torch import nn
+import torch.nn.functional as F
+
 
 
 logger = logging.getLogger("dinov2")
@@ -73,7 +75,8 @@ class MemEffAttention(Attention):
 
         q, k, v = unbind(qkv, 2)
 
-        x = memory_efficient_attention(q, k, v, attn_bias=attn_bias)
+        # x = memory_efficient_attention(q, k, v, attn_bias=attn_bias)
+        x = F.scaled_dot_product_attention(q, k, v, attn_mask=attn_bias)
         x = x.reshape([B, N, C])
 
         x = self.proj(x)

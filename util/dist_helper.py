@@ -11,10 +11,17 @@ def setup_distributed(backend="nccl", port=None):
     Originally licensed MIT, Copyright (c) 2020 Wei Li
     """
     num_gpus = torch.cuda.device_count()
-    os.environ['RANK'] = '0'
-    os.environ['WORLD_SIZE']='1'
-    os.environ['MASTER_ADDR'] = 'localhost'
-    os.environ['MASTER_PORT'] = '12345'
+    if 'RANK' in os.environ and 'WORLD_SIZE' in os.environ:
+        rank = int(os.environ["RANK"])
+        world_size = int(os.environ["WORLD_SIZE"])
+    else:
+        # Solo se lanci il file .py direttamente senza launcher
+        rank = 0
+        world_size = 1
+        os.environ['RANK'] = '0'
+        os.environ['WORLD_SIZE'] = '1'
+        os.environ['MASTER_ADDR'] = 'localhost'
+        os.environ['MASTER_PORT'] = str(port) if port else '12345'
 
     if "SLURM_JOB_ID" in os.environ:
 

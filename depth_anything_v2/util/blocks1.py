@@ -27,7 +27,7 @@ def _make_scratch(in_shape, out_shape, groups=1, expand=False):
 
 
 class DAFH(nn.Module):
-    def __init__(self, channels, factor=8, norm_type='layer'):
+    def __init__(self, channels, factor=8, norm_type='layer', init_alpha=0.5):
         super().__init__()
         # 动态调整groups，确保每组至少有8个通道
         self.groups = min(factor, channels // 8)
@@ -53,7 +53,7 @@ class DAFH(nn.Module):
         self.channel_attn2 = self._build_channel_attention()
 
         # 自适应融合参数（初始化）
-        self.alpha = nn.Parameter(torch.ones(1))
+        self.alpha = nn.Parameter(torch.tensor([float(init_alpha)]))
 
         self._init_weights()
 
@@ -90,31 +90,27 @@ class DAFH(nn.Module):
         nn.init.kaiming_normal_(self.depthwise_path[2].weight, mode='fan_out')
 
     def forward(self, x):
-        residual = x  # 残差连接
+        residual = x
         b, c, h, w = x.size()
         x = x.contiguous()
-        # 分组处理
         group_x = x.view(b * self.groups, self.channels_per_group, h, w)
 
-        # 空间注意力
-        spatial_attn = self.spatial_path(group_x)
-        modulated_x = group_x * spatial_attn
-
-        # 深度路径
+        # Branch I: Depthwise Path (D_i)
         dw_feature = self.depthwise_path(group_x)
+        ca1 = self.channel_attn1(dw_feature) # Legato a DSConv
 
-        # 通道注意力
-        ca1 = self.channel_attn1(modulated_x)
-        ca2 = self.channel_attn2(dw_feature)
+        # Branch II: Spatial Path (S_i)
+        spatial_mask = self.spatial_path(group_x)
+        modulated_x = group_x * spatial_mask
+        ca2 = self.channel_attn2(modulated_x) # Legato a SA
 
-        # 自适应融合
-        alpha = torch.sigmoid(self.alpha)
+        # Eq. 10: C_i = (alpha * CA1(D_i) + (1 - alpha) * CA2(S_i)) odot G_i
+        # alpha=1 -> focus su Branch-I (DSConv, fine-grained); alpha=0 -> Branch-II (SA, semantic)
+        alpha = self.alpha.clamp(0.0, 1.0)
         fused_attn = alpha * ca1 + (1 - alpha) * ca2
 
-        # 特征增强并添加残差
         enhanced = group_x * fused_attn
-        enhanced = enhanced.view(b, c, h, w)
-        return enhanced + residual
+        return enhanced.view(b, c, h, w) + residual
 
 
 class ResidualConvUnit(nn.Module):
@@ -154,7 +150,8 @@ class FeatureFusionBlock(nn.Module):
             bn=False,
             expand=False,
             align_corners=True,
-            size=None
+            size=None,
+            init_alpha=0.5
     ):
         super(FeatureFusionBlock, self).__init__()
         self.deconv = deconv
@@ -183,38 +180,47 @@ class FeatureFusionBlock(nn.Module):
             )
         else:
             self.upsample = None
-        self.dafh = DAFH(features)
+        self.dafh = DAFH(features, init_alpha=init_alpha)
+        self.resConfUnit1 = ResidualConvUnit(features, activation, bn=False)
+        self.resConfUnit2 = ResidualConvUnit(features, activation, bn=False)
         # 量化兼容的加法
         self.skip_add = nn.quantized.FloatFunctional()
         self.size = size
 
     def forward(self, *xs, size=None):
-        output = xs[0]
-        # 特征融合
-        if len(xs) == 2:
-            output = self.skip_add.add(output, self.resConfUnit1(xs[1]))
+        # Paper (Eq. 1): F_fuse = RCU1(Z1) + Z2
+        # Z1 = fixed input (main path / deeper feature) = xs[0]
+        # Z2 = optional input (encoder skip) = xs[1] (assente in HAMF1)
 
-        # 特征增强
-        output = self.resConfUnit2(output)
+        z1 = xs[0]
+
+        if len(xs) == 2:
+            # Allineamento dimensioni: portiamo Z1 alla risoluzione di Z2
+            if z1.shape[2:] != xs[1].shape[2:]:
+                z1 = nn.functional.interpolate(
+                    z1,
+                    size=xs[1].shape[2:],
+                    mode='bilinear',
+                    align_corners=self.align_corners
+                )
+            output = self.skip_add.add(self.resConfUnit1(z1), xs[1])
+        else:
+            # HAMF1: solo Z1 — F_fuse = RCU1(Z1)
+            output = self.resConfUnit1(z1)
+
+        # Eq. 3: F_attn = RCU2(DAFH(F_fuse))
         output = self.dafh(output)
-        # 上采样分支
+        output = self.resConfUnit2(output)
+
+        # 4. UPSAMPLING PER IL BLOCCO SUCCESSIVO (Eq. 4)
         if self.deconv:
             output = self.upsample(output)
         else:
-            # 动态确定上采样尺寸
+            # Upsampling bilineare standard
             target_size = self.size if size is None else size
             if target_size is None:
-                output = nn.functional.interpolate(
-                    output, scale_factor=2,
-                    mode='bilinear',
-                    align_corners=self.align_corners
-                )
+                output = nn.functional.interpolate(output, scale_factor=2, mode='bilinear', align_corners=self.align_corners)
             else:
-                output = nn.functional.interpolate(
-                    output, size=target_size,
-                    mode='bilinear',
-                    align_corners=self.align_corners
-                )
+                output = nn.functional.interpolate(output, size=target_size, mode='bilinear', align_corners=self.align_corners)
 
-        # 通道调整
         return self.out_conv(output)

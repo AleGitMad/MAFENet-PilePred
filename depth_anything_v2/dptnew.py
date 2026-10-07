@@ -8,15 +8,17 @@ from .dinov2 import DINOv2
 from .util.blocks1 import FeatureFusionBlock, _make_scratch
 from .util.transform import Resize, NormalizeImage, PrepareForNet
 
-def _make_fusion_block(features, use_bn, size=None):
+def _make_fusion_block(features, use_bn, size=None, init_alpha=0.5):
+    # Paper Eq. 4: F_up = Deconv3x3(F_attn) — upsampling appreso, non bilineare
     return FeatureFusionBlock(
         features,
         nn.ReLU(False),
-        deconv=False,
+        deconv=True,
         bn=use_bn,
         expand=False,
         align_corners=True,
         size=size,
+        init_alpha=init_alpha,
     )
 
 
@@ -96,19 +98,26 @@ class DPTHead(nn.Module):
         
         self.scratch.stem_transpose = None
         
-        self.scratch.refinenet1 = _make_fusion_block(features, use_bn)
-        self.scratch.refinenet2 = _make_fusion_block(features, use_bn)
-        self.scratch.refinenet3 = _make_fusion_block(features, use_bn)
-        self.scratch.refinenet4 = _make_fusion_block(features, use_bn)
+        # Paper Sez. III-B: alpha = 0 in HAMF1/HAMF2 (priorita' Branch-II / semantica),
+        # alpha = 1 in HAMF3/HAMF4 (priorita' Branch-I / fine-grained).
+        # Mappatura DPT-style: refinenet4=HAMF1, refinenet3=HAMF2, refinenet2=HAMF3, refinenet1=HAMF4.
+        self.scratch.refinenet4 = _make_fusion_block(features, use_bn, init_alpha=0.0)  # HAMF1
+        self.scratch.refinenet3 = _make_fusion_block(features, use_bn, init_alpha=0.0)  # HAMF2
+        self.scratch.refinenet2 = _make_fusion_block(features, use_bn, init_alpha=1.0)  # HAMF3
+        self.scratch.refinenet1 = _make_fusion_block(features, use_bn, init_alpha=1.0)  # HAMF4
         
         head_features_1 = features
         head_features_2 = 32
         
         self.scratch.output_conv1 = nn.Conv2d(head_features_1, head_features_1 // 2, kernel_size=3, stride=1, padding=1)
+        # last_conv = nn.Conv2d(head_features_2, 1, kernel_size=1, stride=1, padding=0)
+        # nn.init.constant_(last_conv.bias, 50.0)
+        # # nn.init.constant_(last_conv.bias, 1.0)
         self.scratch.output_conv2 = nn.Sequential(
             nn.Conv2d(head_features_1 // 2, head_features_2, kernel_size=3, stride=1, padding=1),
             nn.ReLU(True),
             nn.Conv2d(head_features_2, 1, kernel_size=1, stride=1, padding=0),
+            # last_conv,
             nn.Sigmoid()
         )
     
@@ -181,11 +190,13 @@ class DepthAnythingV2(nn.Module):
     
     def forward(self, x):
         patch_h, patch_w = x.shape[-2] // 14, x.shape[-1] // 14
-        
+
         features = self.pretrained.get_intermediate_layers(x, self.intermediate_layer_idx[self.encoder], return_class_token=True)
 
         depth = self.depth_head(features, patch_h, patch_w) * self.max_depth
-        
+        # depth = self.depth_head(features, patch_h, patch_w)
+        # depth = depth.clamp(min=0.001, max=self.max_depth)
+
         return depth.squeeze(1)
     
     @torch.no_grad()
