@@ -1,4 +1,4 @@
-## DA3-PilePred
+## MAFENet-PilePred
 Fine tuned version of the model MAFENet, with some modifications to actually work in nDSM prediction.
 
 ## 📝 Citations
