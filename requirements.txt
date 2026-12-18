@@ -1,13 +1,16 @@
 absl-py==2.1.0
 addict==2.4.0
+affine==3.0.1
 asttokens==3.0.0
-attrs==25.1.0
+attrs==26.1.0
 backcall==0.2.0
 blinker==1.8.2
 cachetools==5.5.2
-certifi==2025.1.31
+certifi==2026.10.23
 charset-normalizer==3.4.1
-click==8.1.8
+click==8.5.0
+click-plugins==1.1.1.2
+cligj==0.7.2
 cmake==3.31.6
 comm==0.2.2
 ConfigArgParse==1.7
@@ -95,12 +98,13 @@ pure_eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_17335694
 pyasn1==0.6.1
 pyasn1_modules==0.4.1
 Pygments==2.19.1
-pyparsing==3.1.4
+pyparsing==3.3.3
 pyquaternion==0.9.9
 python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work
 pytz==2025.1
 PyYAML==6.0.2
 pyzmq @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyzmq_1771716961/work
+rasterio==1.4.3
 referencing==0.35.1
 requests==2.32.3
 requests-oauthlib==2.0.0
